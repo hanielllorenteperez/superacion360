@@ -1,1 +1,30 @@
-{"fondos": {}, "musica": {}}
+{
+ "fondos": {
+  "atardecer-valle": 1,
+  "bosque": 1,
+  "campo": 1,
+  "cascada": 1,
+  "estrellas": 1
+ },
+ "musica": {
+  "midnight-tale": 1
+ },
+ "subs": {
+  "karaoke": 1
+ },
+ "gancho": {
+  "caja": 1
+ },
+ "grade": {
+  "natural": 1
+ },
+ "acento": {
+  "oro": 1
+ },
+ "zoom": {
+  "entra": 1
+ },
+ "barra": {
+  "arriba": 1
+ }
+}
