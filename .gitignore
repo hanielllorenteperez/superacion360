@@ -1,0 +1,16 @@
+node_modules/
+.cache/
+.remotion/
+salida/
+fotos/
+pistas/
+*.log
+__pycache__/
+.env
+public/frases/
+guiones/hoy/
+guiones/frases.json
+guiones/prueba.json
+client_secret*.json
+permiso*.json
+_mix_*.wav
