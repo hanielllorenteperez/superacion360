@@ -1,1 +1,20 @@
-{}
+{
+ "leido": "2026-12-11T20:40:38Z",
+ "canal": {
+  "nombre": "Superación360",
+  "suscriptores": 20,
+  "suscriptores_ocultos": false,
+  "vistas": 3731,
+  "videos": 10
+ },
+ "videos": {
+  "0zrcOdrdhvg": {
+   "titulo": "TENER MIEDO ESTÁ BIEN, PERO DA EL PASO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  }
+ }
+}
