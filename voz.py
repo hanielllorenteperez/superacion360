@@ -27,7 +27,7 @@ def decodificar(datos):
 
 
 async def frase(texto, ritmo):
-    for intento in range(5):
+    for intento in range(8):   # el servicio de voz a veces corta: más intentos y con más espera
         try:
             c = edge_tts.Communicate(texto, g["voz"], rate=ritmo, pitch=g.get("tono", "+0Hz"), boundary="WordBoundary")
             audio, marcas = b"", []
@@ -41,7 +41,7 @@ async def frase(texto, ritmo):
                 return x, [(a - recorte / SR, b - recorte / SR) for a, b in marcas]
         except Exception as e:
             print("reintento", intento + 1, e)
-        await asyncio.sleep(2)
+        await asyncio.sleep(3 * (intento + 1))
     raise SystemExit("No se pudo hacer la voz: " + texto)
 
 
