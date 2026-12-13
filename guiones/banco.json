@@ -148,5 +148,250 @@
   "id": "30-decision",
   "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA",
   "texto": "Un nuevo año no cambia tu vida, pero tus decisiones sí. No esperes a enero para empezar. Empieza hoy, en este momento, con lo que tienes. Las mejores historias no comienzan con fuegos artificiales. Comienzan con una decisión tranquila."
+ },
+ {
+  "id": "31-empieza",
+  "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO",
+  "texto": "No esperes a sentirte listo. Nadie se siente listo la primera vez. La seguridad no llega antes de empezar, llega mientras avanzas. Da un paso pequeño hoy, aunque salga torcido. Lo torcido se arregla. Lo que nunca empiezas, no."
+ },
+ {
+  "id": "32-descanso-merecido",
+  "titulo": "DESCANSAR TAMBIÉN ES AVANZAR",
+  "texto": "Descansar no es rendirse. Tu cuerpo y tu mente no son máquinas. Parar un día puede salvarte de abandonar para siempre. Respira, duerme, vuelve mañana. El camino seguirá ahí, y tú llegarás con más fuerza."
+ },
+ {
+  "id": "33-envidia",
+  "titulo": "LA ENVIDIA TE ENSEÑA LO QUE QUIERES",
+  "texto": "Cuando el logro de otro te duela, no te castigues. Pregúntate qué te está diciendo. Quizás te muestra algo que tú también deseas. Usa esa señal como mapa, no como veneno. Su victoria no te quita la tuya."
+ },
+ {
+  "id": "34-uno-por-ciento",
+  "titulo": "MEJORA UN POCO CADA DÍA",
+  "texto": "No necesitas cambiar tu vida en una noche. Mejora un poco hoy. Una página, una caminata, una llamada pendiente. Parece poco, pero en un año ese poco se convierte en otra persona."
+ },
+ {
+  "id": "35-decir-no",
+  "titulo": "APRENDE A DECIR QUE NO",
+  "texto": "Cada vez que dices que sí a todo, te dices que no a ti. No tienes que explicar demasiado. Un no amable también es respeto. Quien te quiere de verdad lo entenderá."
+ },
+ {
+  "id": "36-critica",
+  "titulo": "NO TODOS VAN A APLAUDIRTE",
+  "texto": "Habrá gente que no entienda tu camino. Algunos opinarán sin haberlo intentado nunca. Escucha lo que te sirva y suelta lo demás. No construyas tu vida para quien solo mira desde la grada."
+ },
+ {
+  "id": "37-pasado",
+  "titulo": "NO ERES TUS ERRORES",
+  "texto": "Te equivocaste, como todos. Pero un error es algo que hiciste, no lo que eres. Aprende, pide perdón si hace falta, y sigue. Castigarte para siempre no repara nada."
+ },
+ {
+  "id": "38-miedo-fallar",
+  "titulo": "EL MIEDO A FALLAR TE ESTÁ FRENANDO",
+  "texto": "Imagina que fallas. Aprenderías algo y podrías intentarlo otra vez. Ahora imagina que nunca lo intentas. Esa duda te va a acompañar años. Fallar duele un rato. No intentarlo pesa mucho más."
+ },
+ {
+  "id": "39-disciplina",
+  "titulo": "HAZLO AUNQUE NO TENGAS GANAS",
+  "texto": "Las ganas no siempre aparecen. Hazlo corto, hazlo lento, pero hazlo. Muchas veces la motivación llega después de empezar. Los días sin ganas son los que más te construyen."
+ },
+ {
+  "id": "40-solo-hoy",
+  "titulo": "SOLO TIENES QUE PODER CON HOY",
+  "texto": "No cargues todo el año sobre tus hombros. Hoy no tienes que resolver tu vida entera. Solo el siguiente paso. Y mañana, otro. Así se cruzan las montañas."
+ },
+ {
+  "id": "41-amor-propio",
+  "titulo": "HÁBLATE COMO A UN AMIGO",
+  "texto": "Si un amigo se equivocara, no le dirías que no vale nada. Entonces, por qué te lo dices a ti. Trátate con la misma paciencia. Tú también mereces tu cariño."
+ },
+ {
+  "id": "42-ritmo",
+  "titulo": "NO VAS TARDE",
+  "texto": "Algunos empiezan a los veinte, otros a los cincuenta. No existe un reloj igual para todos. Lo importante no es cuándo llegas, sino no quedarte sentado. Tu momento puede estar empezando ahora."
+ },
+ {
+  "id": "43-pedir-ayuda",
+  "titulo": "PEDIR AYUDA ES DE VALIENTES",
+  "texto": "No tienes que poder con todo en silencio. Contar lo que te pasa no te hace débil. Busca a alguien de confianza, o a un profesional. A veces una conversación cambia el peso de todo."
+ },
+ {
+  "id": "44-semillas",
+  "titulo": "LO QUE SIEMBRAS TARDA EN VERSE",
+  "texto": "Plantas una semilla y al día siguiente no ves nada. Eso no significa que no pase nada. Debajo de la tierra ya están creciendo las raíces. Sigue regando."
+ },
+ {
+  "id": "45-telefono",
+  "titulo": "DEJA EL TELÉFONO UN RATO",
+  "texto": "Miras la vida de otros y se te olvida la tuya. Apaga la pantalla una hora. Camina, lee, habla con alguien de tu casa. Tu vida está pasando aquí, no en el dedo que desliza."
+ },
+ {
+  "id": "46-palabra",
+  "titulo": "CUMPLE LO QUE TE PROMETES",
+  "texto": "Cada promesa que cumples contigo suma confianza. Empieza con una pequeña. Levantarte a tu hora, beber agua, ordenar tu mesa. Cuando te cumples, empiezas a creerte capaz."
+ },
+ {
+  "id": "47-cerrar",
+  "titulo": "CERRAR UNA PUERTA TAMBIÉN DUELE",
+  "texto": "Irse de un lugar que ya no te hace bien cuesta. Vas a dudar y a extrañar. Pero quedarte por miedo cuesta más. Lo nuevo necesita espacio para llegar."
+ },
+ {
+  "id": "48-comparar-ayer",
+  "titulo": "COMPÁRATE SOLO CON TU AYER",
+  "texto": "Hace un año había cosas que no sabías hacer. Míralas ahora. Ese es el único marcador que importa. Si hoy eres un poco mejor que ayer, vas bien."
+ },
+ {
+  "id": "49-ansiedad",
+  "titulo": "RESPIRA ANTES DE DECIDIR",
+  "texto": "Cuando todo se acelera, no decidas todavía. Toma aire despacio, cuatro veces. La mayoría de las urgencias no lo son tanto. Con calma se ve lo que con miedo se esconde."
+ },
+ {
+  "id": "50-oportunidad",
+  "titulo": "LA OPORTUNIDAD TAMBIÉN SE FABRICA",
+  "texto": "No te quedes esperando el golpe de suerte. Escribe ese mensaje, muestra tu trabajo, toca esa puerta. Muchas dirán que no. Solo necesitas una que diga que sí."
+ },
+ {
+  "id": "51-agradecer",
+  "titulo": "AGRADECE ANTES DE PEDIR",
+  "texto": "Hoy despertaste. Hay alguien que te quiere, algo que sabes hacer, un plato en la mesa. No es todo lo que sueñas, pero es un buen lugar para empezar. Desde la gratitud se camina más ligero."
+ },
+ {
+  "id": "52-orgullo",
+  "titulo": "SIÉNTETE ORGULLOSO DE TI",
+  "texto": "Has seguido adelante en días que nadie vio. Nadie te dio una medalla por levantarte. Te la mereces igual. Reconoce tu esfuerzo, aunque todavía no hayas llegado."
+ },
+ {
+  "id": "53-perfeccion",
+  "titulo": "HECHO ES MEJOR QUE PERFECTO",
+  "texto": "Llevas meses puliendo lo que nadie ha visto. Muéstralo. Te van a corregir, y vas a mejorar. Lo perfecto que se queda guardado no ayuda a nadie."
+ },
+ {
+  "id": "54-energia",
+  "titulo": "RODÉATE DE QUIEN TE HACE CRECER",
+  "texto": "Hay personas que te dejan con ganas de intentar. Y otras que te apagan sin darse cuenta. Fíjate cómo quedas después de estar con cada una. Tu compañía también decide tu camino."
+ },
+ {
+  "id": "55-duda",
+  "titulo": "LA DUDA NO ES UNA ORDEN",
+  "texto": "Tu cabeza puede decirte que no vas a poder. Escuchar esa voz no te obliga a obedecerla. Puedes dudar y avanzar al mismo tiempo. Los hechos le van a responder."
+ },
+ {
+  "id": "56-lunes",
+  "titulo": "NO ESPERES AL LUNES",
+  "texto": "El lunes, el mes que viene, el año nuevo. Siempre hay una fecha mejor en el futuro. La única que tienes es esta. Haz cinco minutos ahora y ya habrás empezado."
+ },
+ {
+  "id": "57-cicatriz",
+  "titulo": "TUS CICATRICES CUENTAN QUE SEGUISTE",
+  "texto": "Hay cosas que te rompieron un poco. Y aun así aquí estás. No tienes que esconder lo que viviste. De ahí sale la fuerza con la que un día vas a levantar a otro."
+ },
+ {
+  "id": "58-foco",
+  "titulo": "UNA COSA A LA VEZ",
+  "texto": "Quieres hacerlo todo y terminas sin hacer nada. Elige una sola. Dale media hora sin interrupciones. Cuando la termines, pasa a la siguiente."
+ },
+ {
+  "id": "59-esperanza",
+  "titulo": "ALGO BUENO PUEDE ESTAR EN CAMINO",
+  "texto": "Hoy no ves la salida, y lo entiendo. Pero tampoco sabías que ibas a superar lo de antes. La vida cambia en días que parecían normales. Quédate a verlo."
+ },
+ {
+  "id": "60-humildad",
+  "titulo": "PREGUNTAR NO TE HACE MENOS",
+  "texto": "El que pregunta parece no saber un minuto. El que no pregunta se queda sin saber toda la vida. Acércate a quien ya lo hizo. Aprender de otros también es inteligencia."
+ },
+ {
+  "id": "61-excusa-edad",
+  "titulo": "NI MUY JOVEN NI MUY MAYOR",
+  "texto": "Te dirán que todavía es pronto o que ya es tarde. Las dos frases sirven para no moverse. Con la edad que tienes puedes aprender algo nuevo este mes. Elige qué."
+ },
+ {
+  "id": "62-dinero",
+  "titulo": "EMPIEZA CON LO QUE TIENES",
+  "texto": "No necesitas el mejor equipo para empezar. Usa tu teléfono, tu cuaderno, tus manos. Lo demás llega después. Muchos proyectos grandes empezaron en una mesa de cocina."
+ },
+ {
+  "id": "63-silencio",
+  "titulo": "TRABAJA SIN ANUNCIARLO",
+  "texto": "No hace falta contarle a todos lo que vas a hacer. Hazlo. Día tras día, sin ruido. Cuando se note, no tendrás que explicar nada."
+ },
+ {
+  "id": "64-enojo",
+  "titulo": "NO RESPONDAS CON RABIA",
+  "texto": "En caliente se dicen cosas que luego pesan. Espera un rato antes de contestar. No es cobardía, es dominio. Tu tranquilidad vale más que ganar una discusión."
+ },
+ {
+  "id": "65-hijos",
+  "titulo": "ALGUIEN APRENDE MIRÁNDOTE",
+  "texto": "Quizás no lo sabes, pero alguien te observa. Un hijo, un hermano, un sobrino. Cada vez que te levantas, le enseñas que se puede. Sigue, también por eso."
+ },
+ {
+  "id": "66-rutina",
+  "titulo": "LA RUTINA TAMBIÉN ES MAGIA",
+  "texto": "No todos los días serán emocionantes. La mayoría serán normales. Ahí es donde se construyen las cosas importantes. Repite lo bueno hasta que sea parte de ti."
+ },
+ {
+  "id": "67-soltar-control",
+  "titulo": "NO TODO DEPENDE DE TI",
+  "texto": "Haz tu parte lo mejor que puedas. Lo demás no está en tus manos. No puedes mandar sobre el clima, ni sobre lo que otros piensan. Soltar eso te devuelve la paz."
+ },
+ {
+  "id": "68-volver",
+  "titulo": "SIEMPRE PUEDES VOLVER A INTENTARLO",
+  "texto": "Lo dejaste, pasaron meses, y te da vergüenza retomar. No la tengas. Volver no borra lo que ya sabías. Empieza hoy desde donde estés."
+ },
+ {
+  "id": "69-corazon",
+  "titulo": "SE PUEDE SEGUIR CON EL CORAZÓN ROTO",
+  "texto": "Hay pérdidas que no se superan en una semana. Llora lo que tengas que llorar. No te exijas sonreír. Un día a la vez, el dolor va dejando sitio para vivir."
+ },
+ {
+  "id": "70-meta",
+  "titulo": "PON TU META DONDE LA VEAS",
+  "texto": "Escribe en un papel lo que quieres. Ponlo donde lo mires cada mañana. Luego anota un paso para esta semana. Un sueño con fecha empieza a parecer un plan."
+ },
+ {
+  "id": "71-gentileza",
+  "titulo": "SÉ AMABLE, TODOS CARGAN ALGO",
+  "texto": "La persona que te atendió mal quizás tuvo un día horrible. No sabes lo que lleva cada uno. Una palabra amable cuesta nada. Y a veces sostiene a alguien."
+ },
+ {
+  "id": "72-trabajo",
+  "titulo": "TU ESFUERZO DE HOY TE ESPERA ADELANTE",
+  "texto": "Lo que haces cansado, sin ganas y sin premio, no se pierde. Se va acumulando. Un día vas a necesitar esa habilidad, y ya la tendrás."
+ },
+ {
+  "id": "73-fracaso-ajeno",
+  "titulo": "UN NO NO ES EL FINAL",
+  "texto": "Te rechazaron. Duele, claro. Pero un no habla de ese momento y de esa puerta. No habla de todo lo que vales. Corrige lo que puedas y toca la siguiente."
+ },
+ {
+  "id": "74-presente",
+  "titulo": "ESTÁ BIEN IR DESPACIO",
+  "texto": "Vas lento, pero vas. El que camina despacio también llega. Lo único que no llega es lo que se queda quieto. Sigue a tu paso."
+ },
+ {
+  "id": "75-decidir",
+  "titulo": "NO ELEGIR TAMBIÉN ES ELEGIR",
+  "texto": "Si no decides tú, decide el tiempo por ti. No necesitas la respuesta perfecta. Elige la mejor que veas hoy. Siempre podrás ajustar el rumbo."
+ },
+ {
+  "id": "76-limites",
+  "titulo": "CUIDAR TU PAZ NO ES EGOÍSMO",
+  "texto": "Alejarte de lo que te hace daño no te convierte en mala persona. Puedes querer a alguien y poner un límite. Tu paz también necesita que la defiendas."
+ },
+ {
+  "id": "77-sonreir",
+  "titulo": "BUSCA ALGO PEQUEÑO QUE TE ALEGRE",
+  "texto": "No siempre habrá grandes noticias. Pero hay café, hay música, hay una llamada de alguien querido. Aprende a ver eso. La felicidad casi siempre llega en trozos pequeños."
+ },
+ {
+  "id": "78-creer",
+  "titulo": "ALGUIEN TIENE QUE CREER, EMPIEZA TÚ",
+  "texto": "Quizás hoy nadie apuesta por lo que haces. Apuesta tú. No con gritos, con trabajo. Cuando lleguen los resultados, otros también van a creer."
+ },
+ {
+  "id": "79-final",
+  "titulo": "TERMINA LO QUE EMPEZASTE",
+  "texto": "Es fácil emocionarse el primer día. Lo difícil es la mitad del camino. Si ya llegaste hasta aquí, no sueltes todavía. Termina, y decide después con la meta a la vista."
  }
 ]

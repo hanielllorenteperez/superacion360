@@ -53,7 +53,13 @@ def descripcion(receta):
         m = json.loads(p.read_text(encoding="utf-8")).get("musica", "")
         if m in CREDITOS:
             musica = f"\n\nMúsica: «{CREDITOS[m]}» de Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
-    return (f"{receta['texto']}\n\nSuscríbete a Superación360 y comparte este vídeo con alguien que lo necesite.\n\n"
+    cierres = ["Suscríbete a Superación360 y comparte este vídeo con alguien que lo necesite.",
+               "¿Con qué frase te quedas? Escríbela en los comentarios.",
+               "Guarda este vídeo para el día que lo necesites.",
+               "Envíaselo a alguien que hoy lo necesite escuchar.",
+               "¿Te pasó algo así? Cuéntanoslo abajo."]
+    cierre = cierres[sum(map(ord, receta["id"])) % len(cierres)]
+    return (f"{receta['texto']}\n\n{cierre}\n\n"
             f"#motivacion #superacion #crecimientopersonal #frasesinspiradoras #shorts{musica}\nVídeos de fondo: Pexels.")
 
 
