@@ -9,3 +9,7 @@
 
 ### 2026-12-11 20:41 UTC · pedidos 1 · montados 1 · subida: no · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/48870754063)
 - (nada subido)
+
+### 2026-12-13 00:38 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/49046218567)
+- DEJA DE COMPARARTE CON LOS DEMÁS → https://youtube.com/shorts/QuWMC9AedsE (público el 2026-12-13T14:00:00.000Z UTC)
+- SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO → https://youtube.com/shorts/tGWHir2MsBs (público el 2026-12-13T23:00:00.000Z UTC)

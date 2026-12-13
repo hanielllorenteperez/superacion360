@@ -1,6 +1,8 @@
 {
  "usados": [
-  "01-miedo"
+  "01-miedo",
+  "02-comparar",
+  "03-rendirse"
  ],
  "shorts": [
   {
@@ -10,6 +12,22 @@
    "url": "https://youtube.com/shorts/0zrcOdrdhvg",
    "modo": "privado",
    "publica": null
+  },
+  {
+   "nombre": "02-comparar",
+   "fecha": "2026-12-13T00:38:49.000Z",
+   "titulo": "DEJA DE COMPARARTE CON LOS DEMÁS",
+   "url": "https://youtube.com/shorts/QuWMC9AedsE",
+   "modo": "programado",
+   "publica": "2026-12-13T14:00:00.000Z"
+  },
+  {
+   "nombre": "03-rendirse",
+   "fecha": "2026-12-13T00:38:52.000Z",
+   "titulo": "SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO",
+   "url": "https://youtube.com/shorts/tGWHir2MsBs",
+   "modo": "programado",
+   "publica": "2026-12-13T23:00:00.000Z"
   }
  ]
 }
