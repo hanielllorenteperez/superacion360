@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T22:48:10Z",
+ "leido": "2026-12-14T14:50:45Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 20,
+  "suscriptores": 23,
   "suscriptores_ocultos": false,
-  "vistas": 3739,
-  "videos": 11
+  "vistas": 4249,
+  "videos": 13
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -19,13 +19,57 @@
   "QuWMC9AedsE": {
    "titulo": "DEJA DE COMPARARTE CON LOS DEMÁS #shorts",
    "visible": "public",
-   "vistas": 487,
+   "vistas": 513,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "tGWHir2MsBs": {
    "titulo": "SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts",
+   "visible": "public",
+   "vistas": 743,
+   "likes": 25,
+   "comentarios": 4,
+   "ultimos": [
+    {
+     "autor": "@SebastianRosa-j6c",
+     "texto": "También quiero que dejen de violar a niñas o traficar mujeres para prostitucion.. es posible sin tener que matar a todos los malos .",
+     "likes": 0,
+     "fecha": "2026-12-14T03:11:57Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@SebastianRosa-j6c",
+     "texto": "Lo que yo quiero es que el vaticano habrá las puertas de su biblioteca al mudo.. sin esconder nada . Eso es posible sin una guerra...?",
+     "likes": 0,
+     "fecha": "2026-12-14T03:10:25Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@RosaMarinaGarcia",
+     "texto": "😂no 😂padrer🎉no 😮me 😮rendire 😮 Padre 😮 Yo 😮 confío 😮en 😢ti😮 tú 😂 palabras 😮es 😮fiel 😅😮 Gracias 😮 Por 😮 Tus 😮 bendicionrs 😮 amen amen glorias amen amen ❤❤❤❤❤❤❤❤😂❤❤",
+     "likes": 0,
+     "fecha": "2026-12-14T02:12:37Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Gracias por tu mensaje! Qué bonito no rendirse, un paso cada día 💪"
+    }
+   ]
+  },
+  "KA3wkxiVw28": {
+   "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS #shorts",
+   "visible": "public",
+   "vistas": 26,
+   "likes": 2,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "dDkqhCMAL50": {
+   "titulo": "NO NECESITAS MOTIVACIÓN, NECESITAS CONSTANCIA #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
