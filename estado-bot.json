@@ -2,7 +2,9 @@
  "usados": [
   "01-miedo",
   "02-comparar",
-  "03-rendirse"
+  "03-rendirse",
+  "04-cero",
+  "05-constancia"
  ],
  "shorts": [
   {
@@ -28,6 +30,22 @@
    "url": "https://youtube.com/shorts/tGWHir2MsBs",
    "modo": "programado",
    "publica": "2026-12-13T23:00:00.000Z"
+  },
+  {
+   "nombre": "04-cero",
+   "fecha": "2026-12-14T00:16:37.000Z",
+   "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS",
+   "url": "https://youtube.com/shorts/KA3wkxiVw28",
+   "modo": "programado",
+   "publica": "2026-12-14T14:00:00.000Z"
+  },
+  {
+   "nombre": "05-constancia",
+   "fecha": "2026-12-14T00:16:39.000Z",
+   "titulo": "NO NECESITAS MOTIVACIÓN, NECESITAS CONSTANCIA",
+   "url": "https://youtube.com/shorts/dDkqhCMAL50",
+   "modo": "programado",
+   "publica": "2026-12-14T23:00:00.000Z"
   }
  ]
 }
