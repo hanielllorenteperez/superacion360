@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-14T15:35:11Z",
+ "leido": "2026-12-15T12:11:31Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 23,
+  "suscriptores": 25,
   "suscriptores_ocultos": false,
-  "vistas": 4993,
-  "videos": 13
+  "vistas": 5404,
+  "videos": 14
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -19,7 +19,7 @@
   "QuWMC9AedsE": {
    "titulo": "DEJA DE COMPARARTE CON LOS DEMÁS #shorts",
    "visible": "public",
-   "vistas": 513,
+   "vistas": 512,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -27,8 +27,8 @@
   "tGWHir2MsBs": {
    "titulo": "SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts",
    "visible": "public",
-   "vistas": 746,
-   "likes": 25,
+   "vistas": 749,
+   "likes": 27,
    "comentarios": 4,
    "ultimos": [
     {
@@ -63,13 +63,39 @@
   "KA3wkxiVw28": {
    "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS #shorts",
    "visible": "public",
-   "vistas": 114,
-   "likes": 7,
+   "vistas": 439,
+   "likes": 19,
    "comentarios": 0,
    "ultimos": []
   },
   "dDkqhCMAL50": {
    "titulo": "NO NECESITAS MOTIVACIÓN, NECESITAS CONSTANCIA #shorts",
+   "visible": "public",
+   "vistas": 627,
+   "likes": 24,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@Marsi-z2t",
+     "texto": "👍",
+     "likes": 0,
+     "fecha": "2026-12-14T23:24:06Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
+  },
+  "gdz8qWP78qA": {
+   "titulo": "CUANDO EL CAMINO SE SIENTE SOLITARIO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "WaxlQavCty8": {
+   "titulo": "LO QUE PASÓ AYER NO DEFINE TU MAÑANA #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
