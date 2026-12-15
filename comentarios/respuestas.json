@@ -1,8 +1,11 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "responder": [
-  {"id": "UgzYq-_JvMnGYvVOe9V4AaABAg", "texto": "¡Gracias por tu mensaje! Qué bonito no rendirse, un paso cada día 💪"}
+  {"id": "Ugzj9N5I2vXQhVHa7Kh4AaABAg", "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"}
  ],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {"id": "UgyUHb7_VqjLvEfpDCd4AaABAg", "motivo": "Tema social/político sensible, sin relación directa; mejor no responder"},
+  {"id": "UgzgtcS8SNBJ0aAqsYh4AaABAg", "motivo": "Religión/política (Vaticano); las reglas piden no responder"}
+ ]
 }
