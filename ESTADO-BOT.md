@@ -20,3 +20,7 @@
 ### 2026-12-14 00:16 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/49183058343)
 - EMPEZAR DE CERO NO ES VOLVER ATRÁS → https://youtube.com/shorts/KA3wkxiVw28 (público el 2026-12-14T14:00:00.000Z UTC)
 - NO NECESITAS MOTIVACIÓN, NECESITAS CONSTANCIA → https://youtube.com/shorts/dDkqhCMAL50 (público el 2026-12-14T23:00:00.000Z UTC)
+
+### 2026-12-15 05:46 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/49472887459)
+- CUANDO EL CAMINO SE SIENTE SOLITARIO → https://youtube.com/shorts/gdz8qWP78qA (público el 2026-12-15T14:00:00.000Z UTC)
+- LO QUE PASÓ AYER NO DEFINE TU MAÑANA → https://youtube.com/shorts/WaxlQavCty8 (público el 2026-12-15T23:00:00.000Z UTC)

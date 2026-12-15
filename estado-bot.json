@@ -4,7 +4,9 @@
   "02-comparar",
   "03-rendirse",
   "04-cero",
-  "05-constancia"
+  "05-constancia",
+  "06-soledad",
+  "07-ayer"
  ],
  "shorts": [
   {
@@ -46,6 +48,22 @@
    "url": "https://youtube.com/shorts/dDkqhCMAL50",
    "modo": "programado",
    "publica": "2026-12-14T23:00:00.000Z"
+  },
+  {
+   "nombre": "06-soledad",
+   "fecha": "2026-12-15T05:46:34.000Z",
+   "titulo": "CUANDO EL CAMINO SE SIENTE SOLITARIO",
+   "url": "https://youtube.com/shorts/gdz8qWP78qA",
+   "modo": "programado",
+   "publica": "2026-12-15T14:00:00.000Z"
+  },
+  {
+   "nombre": "07-ayer",
+   "fecha": "2026-12-15T05:46:39.000Z",
+   "titulo": "LO QUE PASÓ AYER NO DEFINE TU MAÑANA",
+   "url": "https://youtube.com/shorts/WaxlQavCty8",
+   "modo": "programado",
+   "publica": "2026-12-15T23:00:00.000Z"
   }
  ]
 }
