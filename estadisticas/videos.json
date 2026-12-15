@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-15T12:11:31Z",
+ "leido": "2026-12-15T12:38:25Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 25,
@@ -73,7 +73,7 @@
    "visible": "public",
    "vistas": 627,
    "likes": 24,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@Marsi-z2t",
@@ -81,8 +81,8 @@
      "likes": 0,
      "fecha": "2026-12-14T23:24:06Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"
     }
    ]
   },
