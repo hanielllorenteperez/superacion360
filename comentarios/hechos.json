@@ -3,5 +3,20 @@
   "accion": "respondido",
   "fecha": "2026-12-14",
   "texto": "¡Gracias por tu mensaje! Qué bonito no rendirse, un paso cada día 💪"
+ },
+ "Ugzj9N5I2vXQhVHa7Kh4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-15",
+  "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"
+ },
+ "UgyUHb7_VqjLvEfpDCd4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-15",
+  "motivo": "Tema social/político sensible, sin relación directa; mejor no responder"
+ },
+ "UgzgtcS8SNBJ0aAqsYh4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-15",
+  "motivo": "Religión/política (Vaticano); las reglas piden no responder"
  }
 }
