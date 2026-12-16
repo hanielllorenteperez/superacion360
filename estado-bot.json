@@ -6,7 +6,9 @@
   "04-cero",
   "05-constancia",
   "06-soledad",
-  "07-ayer"
+  "07-ayer",
+  "08-tiempo",
+  "09-valor"
  ],
  "shorts": [
   {
@@ -64,6 +66,22 @@
    "url": "https://youtube.com/shorts/WaxlQavCty8",
    "modo": "programado",
    "publica": "2026-12-15T23:00:00.000Z"
+  },
+  {
+   "nombre": "08-tiempo",
+   "fecha": "2026-12-16T04:03:01.000Z",
+   "titulo": "EL TIEMPO VA A PASAR DE TODAS FORMAS",
+   "url": "https://youtube.com/shorts/WHJo-y9HQbk",
+   "modo": "programado",
+   "publica": "2026-12-16T14:00:00.000Z"
+  },
+  {
+   "nombre": "09-valor",
+   "fecha": "2026-12-16T04:03:04.000Z",
+   "titulo": "VALES MÁS DE LO QUE TE HICIERON CREER",
+   "url": "https://youtube.com/shorts/E2msqvGhXnA",
+   "modo": "programado",
+   "publica": "2026-12-16T23:00:00.000Z"
   }
  ]
 }
