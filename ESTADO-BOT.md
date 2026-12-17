@@ -28,3 +28,7 @@
 ### 2026-12-16 04:03 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/49714167904)
 - EL TIEMPO VA A PASAR DE TODAS FORMAS → https://youtube.com/shorts/WHJo-y9HQbk (público el 2026-12-16T14:00:00.000Z UTC)
 - VALES MÁS DE LO QUE TE HICIERON CREER → https://youtube.com/shorts/E2msqvGhXnA (público el 2026-12-16T23:00:00.000Z UTC)
+
+### 2026-12-17 01:13 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/49947430860)
+- ESTÁS CANSADO, Y NO ES POR DÉBIL → https://youtube.com/shorts/ecsNV2GPZwk (público el 2026-12-17T14:00:00.000Z UTC)
+- CELEBRA TUS PEQUEÑOS AVANCES → https://youtube.com/shorts/1PY69rpJSk4 (público el 2026-12-17T23:00:00.000Z UTC)

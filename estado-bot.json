@@ -8,7 +8,9 @@
   "06-soledad",
   "07-ayer",
   "08-tiempo",
-  "09-valor"
+  "09-valor",
+  "10-descanso",
+  "11-pequenas"
  ],
  "shorts": [
   {
@@ -82,6 +84,22 @@
    "url": "https://youtube.com/shorts/E2msqvGhXnA",
    "modo": "programado",
    "publica": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "nombre": "10-descanso",
+   "fecha": "2026-12-17T01:13:04.000Z",
+   "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL",
+   "url": "https://youtube.com/shorts/ecsNV2GPZwk",
+   "modo": "programado",
+   "publica": "2026-12-17T14:00:00.000Z"
+  },
+  {
+   "nombre": "11-pequenas",
+   "fecha": "2026-12-17T01:13:07.000Z",
+   "titulo": "CELEBRA TUS PEQUEÑOS AVANCES",
+   "url": "https://youtube.com/shorts/1PY69rpJSk4",
+   "modo": "programado",
+   "publica": "2026-12-17T23:00:00.000Z"
   }
  ]
 }
