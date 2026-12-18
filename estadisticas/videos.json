@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T22:46:55Z",
+ "leido": "2026-12-18T00:58:11Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
   "vistas": 7680,
-  "videos": 19
+  "videos": 20
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -113,7 +113,7 @@
   "E2msqvGhXnA": {
    "titulo": "VALES MÁS DE LO QUE TE HICIERON CREER #shorts",
    "visible": "public",
-   "vistas": 601,
+   "vistas": 608,
    "likes": 30,
    "comentarios": 0,
    "ultimos": []
@@ -121,16 +121,16 @@
   "ecsNV2GPZwk": {
    "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL #shorts",
    "visible": "public",
-   "vistas": 53,
+   "vistas": 55,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "1PY69rpJSk4": {
    "titulo": "CELEBRA TUS PEQUEÑOS AVANCES #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 16,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   }
