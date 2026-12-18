@@ -10,7 +10,9 @@
   "08-tiempo",
   "09-valor",
   "10-descanso",
-  "11-pequenas"
+  "11-pequenas",
+  "12-fracaso",
+  "13-sueno"
  ],
  "shorts": [
   {
@@ -100,6 +102,22 @@
    "url": "https://youtube.com/shorts/1PY69rpJSk4",
    "modo": "programado",
    "publica": "2026-12-17T23:00:00.000Z"
+  },
+  {
+   "nombre": "12-fracaso",
+   "fecha": "2026-12-18T15:25:58.000Z",
+   "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO",
+   "url": "https://youtube.com/shorts/62jVuWfCtcY",
+   "modo": "programado",
+   "publica": "2026-12-18T23:00:00.000Z"
+  },
+  {
+   "nombre": "13-sueno",
+   "fecha": "2026-12-18T15:26:00.000Z",
+   "titulo": "ESE SUEÑO NO ES UNA TONTERÍA",
+   "url": "https://youtube.com/shorts/4FVUGBenknw",
+   "modo": "programado",
+   "publica": "2026-12-19T14:00:00.000Z"
   }
  ]
 }
