@@ -12,7 +12,9 @@
   "10-descanso",
   "11-pequenas",
   "12-fracaso",
-  "13-sueno"
+  "13-sueno",
+  "14-mente",
+  "15-hoy"
  ],
  "shorts": [
   {
@@ -118,6 +120,22 @@
    "url": "https://youtube.com/shorts/4FVUGBenknw",
    "modo": "programado",
    "publica": "2026-12-19T14:00:00.000Z"
+  },
+  {
+   "nombre": "14-mente",
+   "fecha": "2026-12-19T14:46:40.000Z",
+   "titulo": "CUIDA LO QUE TE DICES A TI MISMO",
+   "url": "https://youtube.com/shorts/BOHJ5mk9VnA",
+   "modo": "programado",
+   "publica": "2026-12-19T23:00:00.000Z"
+  },
+  {
+   "nombre": "15-hoy",
+   "fecha": "2026-12-19T14:46:42.000Z",
+   "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO",
+   "url": "https://youtube.com/shorts/PlAa5nM0XMc",
+   "modo": "programado",
+   "publica": "2026-12-20T14:00:00.000Z"
   }
  ]
 }
