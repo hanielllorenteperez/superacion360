@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-18T22:23:50Z",
+ "leido": "2026-12-19T01:14:22Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 28,
+  "suscriptores": 29,
   "suscriptores_ocultos": false,
   "vistas": 7909,
-  "videos": 20
+  "videos": 21
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -97,7 +97,7 @@
   "WaxlQavCty8": {
    "titulo": "LO QUE PASÓ AYER NO DEFINE TU MAÑANA #shorts",
    "visible": "public",
-   "vistas": 718,
+   "vistas": 717,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -113,7 +113,7 @@
   "E2msqvGhXnA": {
    "titulo": "VALES MÁS DE LO QUE TE HICIERON CREER #shorts",
    "visible": "public",
-   "vistas": 630,
+   "vistas": 634,
    "likes": 32,
    "comentarios": 0,
    "ultimos": []
@@ -121,7 +121,7 @@
   "ecsNV2GPZwk": {
    "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL #shorts",
    "visible": "public",
-   "vistas": 69,
+   "vistas": 70,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -136,9 +136,9 @@
   },
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 58,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
