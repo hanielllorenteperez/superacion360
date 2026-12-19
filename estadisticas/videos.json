@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T19:48:12Z",
+ "leido": "2026-12-19T23:58:58Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 32,
   "suscriptores_ocultos": false,
   "vistas": 8039,
-  "videos": 22
+  "videos": 23
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -105,7 +105,7 @@
   "WHJo-y9HQbk": {
    "titulo": "EL TIEMPO VA A PASAR DE TODAS FORMAS #shorts",
    "visible": "public",
-   "vistas": 218,
+   "vistas": 216,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -113,7 +113,7 @@
   "E2msqvGhXnA": {
    "titulo": "VALES MÁS DE LO QUE TE HICIERON CREER #shorts",
    "visible": "public",
-   "vistas": 639,
+   "vistas": 637,
    "likes": 31,
    "comentarios": 0,
    "ultimos": []
@@ -121,7 +121,7 @@
   "ecsNV2GPZwk": {
    "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL #shorts",
    "visible": "public",
-   "vistas": 77,
+   "vistas": 78,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -129,7 +129,7 @@
   "1PY69rpJSk4": {
    "titulo": "CELEBRA TUS PEQUEÑOS AVANCES #shorts",
    "visible": "public",
-   "vistas": 123,
+   "vistas": 124,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -137,7 +137,7 @@
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
    "visible": "public",
-   "vistas": 119,
+   "vistas": 128,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -145,16 +145,16 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 608,
-   "likes": 25,
+   "vistas": 620,
+   "likes": 24,
    "comentarios": 0,
    "ultimos": []
   },
   "BOHJ5mk9VnA": {
    "titulo": "CUIDA LO QUE TE DICES A TI MISMO #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 166,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
