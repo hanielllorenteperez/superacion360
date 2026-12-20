@@ -2,55 +2,55 @@
  "fondos": {
   "atardecer-valle": 6,
   "bosque": 6,
-  "campo": 5,
+  "campo": 6,
   "cascada": 6,
-  "estrellas": 5,
-  "hojas": 5,
-  "lago-bruma": 5,
-  "mar": 5,
-  "montana": 5,
-  "niebla": 5,
-  "nubes": 5,
-  "olas": 5,
+  "estrellas": 6,
+  "hojas": 6,
+  "lago-bruma": 6,
+  "mar": 6,
+  "montana": 6,
+  "niebla": 6,
+  "nubes": 6,
+  "olas": 6,
   "sombras": 6,
-  "taza-atardecer": 6
+  "taza-atardecer": 7
  },
  "musica": {
-  "midnight-tale": 4,
+  "midnight-tale": 5,
   "rising-tide": 4,
   "rumination": 4,
-  "teller-of-the-tales": 3
+  "teller-of-the-tales": 4
  },
  "subs": {
-  "karaoke": 3,
+  "karaoke": 4,
   "pildora": 4,
   "cine": 4,
-  "caja": 4
+  "caja": 5
  },
  "gancho": {
-  "caja": 3,
+  "caja": 4,
   "titular": 4,
   "comillas": 4,
-  "nota": 4
+  "nota": 5
  },
  "grade": {
-  "natural": 3,
+  "natural": 4,
   "calido": 4,
   "dorado": 4,
-  "frio": 4
+  "frio": 5
  },
  "acento": {
-  "oro": 3,
+  "oro": 4,
   "cian": 4,
   "lila": 4,
-  "coral": 4
+  "coral": 5
  },
  "zoom": {
-  "entra": 8,
-  "sale": 7
+  "entra": 9,
+  "sale": 8
  },
  "barra": {
-  "arriba": 8,
-  "abajo": 7
+  "arriba": 9,
+  "abajo": 8
  }
 }

@@ -14,7 +14,9 @@
   "12-fracaso",
   "13-sueno",
   "14-mente",
-  "15-hoy"
+  "15-hoy",
+  "16-soltar",
+  "17-resiliencia"
  ],
  "shorts": [
   {
@@ -136,6 +138,22 @@
    "url": "https://youtube.com/shorts/PlAa5nM0XMc",
    "modo": "programado",
    "publica": "2026-12-20T14:00:00.000Z"
+  },
+  {
+   "nombre": "16-soltar",
+   "fecha": "2026-12-20T14:57:58.000Z",
+   "titulo": "SUELTA LO QUE YA NO TE HACE BIEN",
+   "url": "https://youtube.com/shorts/Yo5kmB55mBw",
+   "modo": "programado",
+   "publica": "2026-12-20T23:00:00.000Z"
+  },
+  {
+   "nombre": "17-resiliencia",
+   "fecha": "2026-12-20T14:58:01.000Z",
+   "titulo": "YA SOBREVIVISTE A TUS PEORES DÍAS",
+   "url": "https://youtube.com/shorts/OhVgPozb-Jo",
+   "modo": "programado",
+   "publica": "2026-12-21T14:00:00.000Z"
   }
  ]
 }

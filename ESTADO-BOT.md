@@ -40,3 +40,7 @@
 ### 2026-12-19 14:46 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/50499949545)
 - CUIDA LO QUE TE DICES A TI MISMO → https://youtube.com/shorts/BOHJ5mk9VnA (público el 2026-12-19T23:00:00.000Z UTC)
 - HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO → https://youtube.com/shorts/PlAa5nM0XMc (público el 2026-12-20T14:00:00.000Z UTC)
+
+### 2026-12-20 14:58 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/50639785238)
+- SUELTA LO QUE YA NO TE HACE BIEN → https://youtube.com/shorts/Yo5kmB55mBw (público el 2026-12-20T23:00:00.000Z UTC)
+- YA SOBREVIVISTE A TUS PEORES DÍAS → https://youtube.com/shorts/OhVgPozb-Jo (público el 2026-12-21T14:00:00.000Z UTC)
