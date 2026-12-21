@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-21T01:13:23Z",
+ "leido": "2026-12-21T11:08:23Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 34,
   "suscriptores_ocultos": false,
-  "vistas": 9469,
+  "vistas": 10023,
   "videos": 25
  },
  "videos": {
@@ -137,7 +137,7 @@
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
    "visible": "public",
-   "vistas": 147,
+   "vistas": 155,
    "likes": 13,
    "comentarios": 1,
    "ultimos": [
@@ -155,15 +155,25 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 825,
-   "likes": 28,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 976,
+   "likes": 38,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@norairenejulcacuarite3332",
+     "texto": "🎉🎉🎉🎉",
+     "likes": 0,
+     "fecha": "2026-12-21T06:46:55Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "BOHJ5mk9VnA": {
    "titulo": "CUIDA LO QUE TE DICES A TI MISMO #shorts",
    "visible": "public",
-   "vistas": 555,
+   "vistas": 560,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -171,16 +181,16 @@
   "PlAa5nM0XMc": {
    "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO #shorts",
    "visible": "public",
-   "vistas": 554,
-   "likes": 24,
+   "vistas": 581,
+   "likes": 26,
    "comentarios": 0,
    "ultimos": []
   },
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 447,
-   "likes": 15,
+   "vistas": 1012,
+   "likes": 20,
    "comentarios": 0,
    "ultimos": []
   },
