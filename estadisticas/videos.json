@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-21T11:43:50Z",
+ "leido": "2026-12-21T21:16:21Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 34,
+  "suscriptores": 35,
   "suscriptores_ocultos": false,
-  "vistas": 10023,
-  "videos": 25
+  "vistas": 11209,
+  "videos": 26
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -155,7 +155,7 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 946,
+   "vistas": 986,
    "likes": 38,
    "comentarios": 1,
    "ultimos": [
@@ -181,21 +181,37 @@
   "PlAa5nM0XMc": {
    "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO #shorts",
    "visible": "public",
-   "vistas": 581,
-   "likes": 26,
+   "vistas": 587,
+   "likes": 25,
    "comentarios": 0,
    "ultimos": []
   },
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 1014,
-   "likes": 20,
+   "vistas": 1033,
+   "likes": 21,
    "comentarios": 0,
    "ultimos": []
   },
   "OhVgPozb-Jo": {
    "titulo": "YA SOBREVIVISTE A TUS PEORES DÍAS #shorts",
+   "visible": "public",
+   "vistas": 118,
+   "likes": 9,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Vs_GNMRWEOc": {
+   "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "KIt6BGJvnoc": {
+   "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
