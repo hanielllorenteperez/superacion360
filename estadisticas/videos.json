@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-20T19:59:09Z",
+ "leido": "2026-12-21T00:41:11Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 33,
+  "suscriptores": 34,
   "suscriptores_ocultos": false,
   "vistas": 9469,
-  "videos": 24
+  "videos": 25
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -63,7 +63,7 @@
   "KA3wkxiVw28": {
    "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS #shorts",
    "visible": "public",
-   "vistas": 467,
+   "vistas": 468,
    "likes": 21,
    "comentarios": 0,
    "ultimos": []
@@ -105,7 +105,7 @@
   "WHJo-y9HQbk": {
    "titulo": "EL TIEMPO VA A PASAR DE TODAS FORMAS #shorts",
    "visible": "public",
-   "vistas": 216,
+   "vistas": 217,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -121,7 +121,7 @@
   "ecsNV2GPZwk": {
    "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL #shorts",
    "visible": "public",
-   "vistas": 78,
+   "vistas": 79,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -129,7 +129,7 @@
   "1PY69rpJSk4": {
    "titulo": "CELEBRA TUS PEQUEÑOS AVANCES #shorts",
    "visible": "public",
-   "vistas": 124,
+   "vistas": 123,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -137,8 +137,8 @@
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
    "visible": "public",
-   "vistas": 145,
-   "likes": 11,
+   "vistas": 148,
+   "likes": 13,
    "comentarios": 1,
    "ultimos": [
     {
@@ -155,7 +155,7 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 825,
+   "vistas": 826,
    "likes": 28,
    "comentarios": 0,
    "ultimos": []
@@ -171,16 +171,16 @@
   "PlAa5nM0XMc": {
    "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO #shorts",
    "visible": "public",
-   "vistas": 410,
-   "likes": 22,
+   "vistas": 551,
+   "likes": 23,
    "comentarios": 0,
    "ultimos": []
   },
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 392,
+   "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
