@@ -16,7 +16,9 @@
   "14-mente",
   "15-hoy",
   "16-soltar",
-  "17-resiliencia"
+  "17-resiliencia",
+  "18-paciencia",
+  "19-excusas"
  ],
  "shorts": [
   {
@@ -154,6 +156,22 @@
    "url": "https://youtube.com/shorts/OhVgPozb-Jo",
    "modo": "programado",
    "publica": "2026-12-21T14:00:00.000Z"
+  },
+  {
+   "nombre": "18-paciencia",
+   "fecha": "2026-12-21T18:19:19.000Z",
+   "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO",
+   "url": "https://youtube.com/shorts/Vs_GNMRWEOc",
+   "modo": "programado",
+   "publica": "2026-12-21T23:00:00.000Z"
+  },
+  {
+   "nombre": "19-excusas",
+   "fecha": "2026-12-21T18:19:21.000Z",
+   "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO",
+   "url": "https://youtube.com/shorts/KIt6BGJvnoc",
+   "modo": "programado",
+   "publica": "2026-12-22T14:00:00.000Z"
   }
  ]
 }

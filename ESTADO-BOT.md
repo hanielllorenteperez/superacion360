@@ -44,3 +44,7 @@
 ### 2026-12-20 14:58 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/50639785238)
 - SUELTA LO QUE YA NO TE HACE BIEN → https://youtube.com/shorts/Yo5kmB55mBw (público el 2026-12-20T23:00:00.000Z UTC)
 - YA SOBREVIVISTE A TUS PEORES DÍAS → https://youtube.com/shorts/OhVgPozb-Jo (público el 2026-12-21T14:00:00.000Z UTC)
+
+### 2026-12-21 18:19 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/50866561337)
+- TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO → https://youtube.com/shorts/Vs_GNMRWEOc (público el 2026-12-21T23:00:00.000Z UTC)
+- LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO → https://youtube.com/shorts/KIt6BGJvnoc (público el 2026-12-22T14:00:00.000Z UTC)
