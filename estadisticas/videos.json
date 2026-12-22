@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-22T11:27:36Z",
+ "leido": "2026-12-22T19:36:50Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 38,
+  "suscriptores": 39,
   "suscriptores_ocultos": false,
-  "vistas": 11420,
-  "videos": 27
+  "vistas": 12246,
+  "videos": 28
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -19,7 +19,7 @@
   "QuWMC9AedsE": {
    "titulo": "DEJA DE COMPARARTE CON LOS DEMÁS #shorts",
    "visible": "public",
-   "vistas": 513,
+   "vistas": 514,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -27,7 +27,7 @@
   "tGWHir2MsBs": {
    "titulo": "SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts",
    "visible": "public",
-   "vistas": 765,
+   "vistas": 767,
    "likes": 28,
    "comentarios": 4,
    "ultimos": [
@@ -197,16 +197,16 @@
   "OhVgPozb-Jo": {
    "titulo": "YA SOBREVIVISTE A TUS PEORES DÍAS #shorts",
    "visible": "public",
-   "vistas": 164,
-   "likes": 11,
+   "vistas": 165,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
    "visible": "public",
-   "vistas": 798,
-   "likes": 38,
+   "vistas": 822,
+   "likes": 39,
    "comentarios": 3,
    "ultimos": [
     {
@@ -240,9 +240,9 @@
   },
   "KIt6BGJvnoc": {
    "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 116,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
