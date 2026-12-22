@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-21T21:38:53Z",
+ "leido": "2026-12-22T02:51:06Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 35,
@@ -137,7 +137,7 @@
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
    "visible": "public",
-   "vistas": 155,
+   "vistas": 156,
    "likes": 13,
    "comentarios": 1,
    "ultimos": [
@@ -181,7 +181,7 @@
   "PlAa5nM0XMc": {
    "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO #shorts",
    "visible": "public",
-   "vistas": 587,
+   "vistas": 593,
    "likes": 25,
    "comentarios": 0,
    "ultimos": []
@@ -189,29 +189,73 @@
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 1033,
-   "likes": 21,
+   "vistas": 1041,
+   "likes": 22,
    "comentarios": 0,
    "ultimos": []
   },
   "OhVgPozb-Jo": {
    "titulo": "YA SOBREVIVISTE A TUS PEORES DÍAS #shorts",
    "visible": "public",
-   "vistas": 118,
-   "likes": 9,
+   "vistas": 161,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
+   "visible": "public",
+   "vistas": 403,
+   "likes": 27,
+   "comentarios": 3,
+   "ultimos": [
+    {
+     "autor": "@MarisaRamriz",
+     "texto": "Amen     Amen",
+     "likes": 0,
+     "fecha": "2026-12-22T02:31:43Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@ChristianneJacoby",
+     "texto": "Bendito mi Dios y Universo",
+     "likes": 0,
+     "fecha": "2026-12-22T02:20:49Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@JuanRenta-c1l",
+     "texto": "Bendito es Dios Todo Poderoso.\nSu Tiempo es Perfecto Amén.",
+     "likes": 1,
+     "fecha": "2026-12-22T01:51:09Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
+  },
+  "KIt6BGJvnoc": {
+   "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "KIt6BGJvnoc": {
-   "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
+  "yNeQPQrL2FQ": {
+   "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "pE-I_O7hiTk": {
+   "titulo": "SAL DE LO CÓMODO, VALE LA PENA #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
