@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-22T19:54:04Z",
+ "leido": "2026-12-23T01:42:37Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 38,
+  "suscriptores": 42,
   "suscriptores_ocultos": false,
   "vistas": 12246,
-  "videos": 28
+  "videos": 29
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -137,7 +137,7 @@
   "62jVuWfCtcY": {
    "titulo": "FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts",
    "visible": "public",
-   "vistas": 156,
+   "vistas": 157,
    "likes": 13,
    "comentarios": 1,
    "ultimos": [
@@ -155,7 +155,7 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 986,
+   "vistas": 984,
    "likes": 38,
    "comentarios": 1,
    "ultimos": [
@@ -173,7 +173,7 @@
   "BOHJ5mk9VnA": {
    "titulo": "CUIDA LO QUE TE DICES A TI MISMO #shorts",
    "visible": "public",
-   "vistas": 560,
+   "vistas": 556,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -189,7 +189,7 @@
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 1044,
+   "vistas": 1046,
    "likes": 23,
    "comentarios": 0,
    "ultimos": []
@@ -197,7 +197,7 @@
   "OhVgPozb-Jo": {
    "titulo": "YA SOBREVIVISTE A TUS PEORES DÍAS #shorts",
    "visible": "public",
-   "vistas": 165,
+   "vistas": 172,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -205,8 +205,8 @@
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
    "visible": "public",
-   "vistas": 823,
-   "likes": 39,
+   "vistas": 877,
+   "likes": 43,
    "comentarios": 3,
    "ultimos": [
     {
@@ -241,16 +241,16 @@
   "KIt6BGJvnoc": {
    "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
    "visible": "public",
-   "vistas": 121,
+   "vistas": 143,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 277,
+   "likes": 29,
    "comentarios": 0,
    "ultimos": []
   },
