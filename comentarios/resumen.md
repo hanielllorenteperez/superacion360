@@ -1,11 +1,15 @@
-Resumen del bot de comentarios (2026-12-15)
+Resumen del bot de comentarios (2026-12-23)
 
-## 💬 Respondidos (1)
+## 💬 Respondidos (2)
 
-- **@Marsi-z2t** en «NO NECESITAS MOTIVACIÓN, NECESITAS CONSTANCIA #shorts»: _👍_ — [ver](https://www.youtube.com/watch?v=dDkqhCMAL50&lc=Ugzj9N5I2vXQhVHa7Kh4AaABAg)
+- **@norairenejulcacuarite3332** en «ESE SUEÑO NO ES UNA TONTERÍA #shorts»: _🎉🎉🎉🎉_ — [ver](https://www.youtube.com/watch?v=4FVUGBenknw&lc=Ugzur1Ee7d6fh1aUBZ14AaABAg)
   - ➜ ¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪
+- **@JoanAtacho** en «FRACASAR NO ES EL FINAL, ES PARTE DEL CAMINO #shorts»: _Que bien...🎉_ — [ver](https://www.youtube.com/watch?v=62jVuWfCtcY&lc=Ugw10RMes5GCV0a3hA94AaABAg)
+  - ➜ ¡Me alegra mucho que te haya gustado! Hoy, un paso más 💪
 
-## 🗑️ Ignorados (2)
+## 🗑️ Ignorados (3)
 
-- **@SebastianRosa-j6c** en «SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts»: _También quiero que dejen de violar a niñas o traficar mujeres para prostitucion.. es posible sin tener que matar a todos los malos ._ — [ver](https://www.youtube.com/watch?v=tGWHir2MsBs&lc=UgyUHb7_VqjLvEfpDCd4AaABAg) (Tema social/político sensible, sin relación directa; mejor no responder)
-- **@SebastianRosa-j6c** en «SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts»: _Lo que yo quiero es que el vaticano habrá las puertas de su biblioteca al mudo.. sin esconder nada . Eso es posible sin una guerra...?_ — [ver](https://www.youtube.com/watch?v=tGWHir2MsBs&lc=UgzgtcS8SNBJ0aAqsYh4AaABAg) (Religión/política (Vaticano); las reglas piden no responder)
+- **@JuanRenta-c1l** en «TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts»: _Bendito es Dios Todo Poderoso.
+Su Tiempo es Perfecto Amén._ — [ver](https://www.youtube.com/watch?v=Vs_GNMRWEOc&lc=Ugy5D05h9wosBsifehl4AaABAg) (Comentario religioso; las reglas piden no responder)
+- **@MarisaRamriz** en «TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts»: _Amen     Amen_ — [ver](https://www.youtube.com/watch?v=Vs_GNMRWEOc&lc=UgxIL7WdqjdPaY2H_xZ4AaABAg) (Comentario religioso (Amén); no responder)
+- **@ChristianneJacoby** en «TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts»: _Bendito mi Dios y Universo_ — [ver](https://www.youtube.com/watch?v=Vs_GNMRWEOc&lc=Ugx1CtHzajl9HvXZI5d4AaABAg) (Comentario religioso; no responder)

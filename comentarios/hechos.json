@@ -18,5 +18,30 @@
   "accion": "ignorado",
   "fecha": "2026-12-15",
   "motivo": "Religión/política (Vaticano); las reglas piden no responder"
+ },
+ "Ugzur1Ee7d6fh1aUBZ14AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"
+ },
+ "Ugw10RMes5GCV0a3hA94AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡Me alegra mucho que te haya gustado! Hoy, un paso más 💪"
+ },
+ "Ugy5D05h9wosBsifehl4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Comentario religioso; las reglas piden no responder"
+ },
+ "UgxIL7WdqjdPaY2H_xZ4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Comentario religioso (Amén); no responder"
+ },
+ "Ugx1CtHzajl9HvXZI5d4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Comentario religioso; no responder"
  }
 }
