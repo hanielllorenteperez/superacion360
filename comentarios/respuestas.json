@@ -1,11 +1,13 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-23",
  "responder": [
-  {"id": "Ugzj9N5I2vXQhVHa7Kh4AaABAg", "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"}
+  {"id": "Ugzur1Ee7d6fh1aUBZ14AaABAg", "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"},
+  {"id": "Ugw10RMes5GCV0a3hA94AaABAg", "texto": "¡Me alegra mucho que te haya gustado! Hoy, un paso más 💪"}
  ],
  "avisar": [],
  "ignorar": [
-  {"id": "UgyUHb7_VqjLvEfpDCd4AaABAg", "motivo": "Tema social/político sensible, sin relación directa; mejor no responder"},
-  {"id": "UgzgtcS8SNBJ0aAqsYh4AaABAg", "motivo": "Religión/política (Vaticano); las reglas piden no responder"}
+  {"id": "Ugy5D05h9wosBsifehl4AaABAg", "motivo": "Comentario religioso; las reglas piden no responder"},
+  {"id": "UgxIL7WdqjdPaY2H_xZ4AaABAg", "motivo": "Comentario religioso (Amén); no responder"},
+  {"id": "Ugx1CtHzajl9HvXZI5d4AaABAg", "motivo": "Comentario religioso; no responder"}
  ]
 }
