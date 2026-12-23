@@ -20,6 +20,14 @@ from fabrica import guardar_estado, leer_estado  # noqa: E402
 FMT = "%Y-%m-%dT%H:%M:%S.000Z"
 CREDITOS = {
     "rumination": "Rumination", "midnight-tale": "Midnight Tale", "teller-of-the-tales": "Teller of the Tales", "rising-tide": "Rising Tide",
+    "almost-in-f": "Almost in F",
+    "clean-soul": "Clean Soul",
+    "dreams-become-real": "Dreams Become Real",
+    "healing": "Healing",
+    "inspired": "Inspired",
+    "meditation-impromptu-01": "Meditation Impromptu 01",
+    "reawakening": "Reawakening",
+    "windswept": "Windswept",
 }
 
 
@@ -51,6 +59,8 @@ def descripcion(receta):
     p = AQUI / "public" / "frases" / f"{receta['id']}.json"
     if p.exists():
         m = json.loads(p.read_text(encoding="utf-8")).get("musica", "")
+        if m and m not in CREDITOS:
+            raise SystemExit(f"Falta el crédito de la música {m} en CREDITOS (licencia CC BY)")
         if m in CREDITOS:
             musica = f"\n\nMúsica: «{CREDITOS[m]}» de Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
     cierres = ["Suscríbete a Superación360 y comparte este vídeo con alguien que lo necesite.",

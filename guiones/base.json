@@ -3,5 +3,25 @@
  "ritmo": "-16%",
  "tono": "-3Hz",
  "cta": "Si esto te ayudó, suscríbete y compártelo con alguien que lo necesite.",
- "videos": []
+ "videos": [],
+ "ctas": {
+  "frase": [
+   "Si esto te ayudó, suscríbete y compártelo con alguien que lo necesite.",
+   "Suscríbete, y guarda este vídeo para el día que lo necesites.",
+   "Si hoy necesitabas escuchar esto, suscríbete, mañana hay otro mensaje para ti.",
+   "Suscríbete y envíaselo a esa persona en la que acabas de pensar."
+  ],
+  "lista": [
+   "Dime en los comentarios cuál vas a probar, y suscríbete para más ideas.",
+   "Guarda este vídeo para no olvidarlas, y suscríbete para más ideas."
+  ],
+  "reto": [
+   "Cuando lo cumplas, escribe hecho en los comentarios, y suscríbete para el próximo reto.",
+   "Si aceptas el reto, escribe acepto en los comentarios, y suscríbete para el próximo."
+  ],
+  "pregunta": [
+   "Te leo en los comentarios, y suscríbete si quieres más preguntas como esta.",
+   "Escribe tu respuesta en los comentarios, y suscríbete para seguir pensando juntos."
+  ]
+ }
 }

@@ -46,7 +46,7 @@ async def frase(texto, ritmo):
 
 
 async def hacer(v, ritmo, pausa_normal):
-    cta = g["cta"]
+    cta = v.get("cta") or g["cta"]
     frases = [f for f in re.split(r"(?<=[.!?])\s+", v["texto"].strip()) if f] + [cta]
     trozos, palabras, t, cta_desde = [], [], 0.0, 0.0
     for k, f in enumerate(frases):
@@ -71,7 +71,7 @@ async def main():
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
             w.writeframes((np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes())
         dura = max(MIN_SEG, t + 1.3)
-        (OUT / f"{v['id']}.json").write_text(json.dumps({"id": v["id"], "palabras": palabras, "dura": dura, "ctaDesde": cta_desde}, ensure_ascii=False), encoding="utf-8")
+        (OUT / f"{v['id']}.json").write_text(json.dumps({"id": v["id"], "palabras": palabras, "dura": dura, "ctaDesde": cta_desde, "formato": v.get("formato", "frase")}, ensure_ascii=False), encoding="utf-8")
         print(v["id"], ritmo, pausa, round(dura, 1), "s")
 
 

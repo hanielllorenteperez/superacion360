@@ -163,8 +163,34 @@ const Subs: React.FC<{ tipo: string; resto: W[]; acento: string; s: number; f: n
   );
 };
 
-export const Frase: React.FC<{ id: string; palabras: W[]; dura: number; ctaDesde: number; fondos: { f: string; dur: number }[]; musica: string; estilo: Estilo }> = ({
-  palabras, ctaDesde, fondos, musica, id, estilo,
+// ---------- FORMATOS: etiqueta arriba (reto / pregunta) y número grande (lista de 3) ----------
+const ETIQUETA: Record<string, string> = { reto: "RETO DE HOY", pregunta: "PREGUNTA PARA TI", lista: "3 IDEAS" };
+const ORDEN = ["Primero,", "Segundo,", "Tercero,"];
+
+const Etiqueta: React.FC<{ texto: string; acento: string; f: number; fps: number }> = ({ texto, acento, f, fps }) => {
+  const e = spring({ frame: f - 4, fps, config: { damping: 13 } });
+  return (
+    <div style={{ position: "absolute", top: 172, width: "100%", display: "flex", justifyContent: "center", opacity: e, transform: `translateY(${(1 - e) * -40}px)` }}>
+      <div style={{ background: acento, color: "#111", borderRadius: 999, padding: "14px 44px", fontFamily: SANS, fontWeight: 900, fontSize: 46, letterSpacing: 3, boxShadow: "0 10px 30px rgba(0,0,0,.45)" }}>{texto}</div>
+    </div>
+  );
+};
+
+const Numero: React.FC<{ palabras: W[]; hasta: number; acento: string; s: number; f: number; fps: number }> = ({ palabras, hasta, acento, s, f, fps }) => {
+  const marcas = ORDEN.map((o) => palabras.find((w) => w.p === o)?.a ?? Infinity);
+  const k = marcas.filter((a) => s >= a - 0.1).length;
+  if (!k || s >= hasta) return null;
+  const e = spring({ frame: f - Math.round((marcas[k - 1] - 0.1) * fps), fps, config: { damping: 11, stiffness: 160 } });
+  return (
+    <div style={{ position: "absolute", top: 560, width: "100%", display: "flex", justifyContent: "center" }}>
+      <div style={{ width: 300, height: 300, borderRadius: 150, border: `14px solid ${acento}`, background: "rgba(0,0,0,.45)", display: "flex", justifyContent: "center", alignItems: "center",
+        fontFamily: SANS, fontWeight: 900, fontSize: 200, color: "#fff", transform: `scale(${0.5 + 0.5 * e})`, opacity: Math.min(1, e), boxShadow: "0 14px 44px rgba(0,0,0,.5)" }}>{k}</div>
+    </div>
+  );
+};
+
+export const Frase: React.FC<{ id: string; palabras: W[]; dura: number; ctaDesde: number; fondos: { f: string; dur: number }[]; musica: string; estilo: Estilo; formato?: string }> = ({
+  palabras, ctaDesde, fondos, musica, id, estilo, formato = "frase",
 }) => {
   const f = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -195,6 +221,9 @@ export const Frase: React.FC<{ id: string; palabras: W[]; dura: number; ctaDesde
       <div style={{ position: "absolute", [estilo.barra === "abajo" ? "bottom" : "top"]: 0, left: 0, height: 10, width: `${(f / durationInFrames) * 100}%`, background: acento }} />
       <div style={{ position: "absolute", top: 90, width: "100%", textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 40, letterSpacing: 6,
         color: "rgba(255,255,255,.88)", textShadow: "0 2px 12px rgba(0,0,0,.7)" }}>SUPERACIÓN <span style={{ color: acento }}>360</span></div>
+
+      {ETIQUETA[formato] && <Etiqueta texto={ETIQUETA[formato]} acento={acento} f={f} fps={fps} />}
+      {formato === "lista" && !enGancho && <Numero palabras={palabras} hasta={ctaDesde - 0.3} acento={acento} s={s} f={f} fps={fps} />}
 
       {enGancho && (<AbsoluteFill style={{ opacity: salidaG }}><Gancho tipo={estilo.gancho} palabras={gancho} acento={acento} s={s} f={f} fps={fps} /></AbsoluteFill>)}
       {!enGancho && <Subs tipo={estilo.subs} resto={resto} acento={acento} s={s} f={f} fps={fps} />}

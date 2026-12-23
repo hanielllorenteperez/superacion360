@@ -120,9 +120,21 @@
   "texto": "Nadie ve el esfuerzo que haces cuando nadie te mira. Las horas extra, los intentos fallidos, las dudas de la noche. Pero todo eso cuenta. Todo suma. Sigue trabajando en silencio, y deja que tu éxito haga el ruido."
  },
  {
+  "id": "lista-antes-dormir",
+  "formato": "lista",
+  "titulo": "3 COSAS QUE HACER ANTES DE DORMIR",
+  "texto": "Tres cosas para cerrar bien el día. Primero, escribe lo que te preocupa, para no llevártelo a la cama. Segundo, recuerda algo que hoy salió bien, aunque sea pequeño. Tercero, decide una sola cosa importante para mañana. Son cinco minutos, y mañana vas a despertar con la mente más ligera."
+ },
+ {
   "id": "25-tormenta",
   "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE",
   "texto": "Estás pasando por una tormenta, pero las tormentas no duran para siempre. Después de la lluvia, el aire es más limpio y la tierra más fértil. Lo que hoy duele, mañana te va a dar fuerza. Aguanta un poco más: el sol ya está saliendo."
+ },
+ {
+  "id": "reto-gracias",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN",
+  "texto": "Hoy te propongo un reto muy sencillo. Piensa en alguien que te ayudó y que quizás no lo sabe. Mándale un mensaje, solo para darle las gracias. Sin motivo, sin pedir nada a cambio. A ti te cuesta un minuto, y a esa persona puede alegrarle toda la semana."
  },
  {
   "id": "26-enfocate",
@@ -130,9 +142,21 @@
   "texto": "Enfócate en lo que sí puedes controlar. Tu actitud, tu esfuerzo, tu próxima decisión. Lo demás no depende de ti, y no vale la pena cargarlo. Cuando sueltas lo que no controlas, te queda más energía para lo que sí importa."
  },
  {
+  "id": "pregunta-diez-anos",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS?",
+  "texto": "¿Qué te diría el niño que fuiste? Imagina que hoy te mira, con sus diez años y sus sueños enormes. Quizás no entienda tus problemas. Pero seguro que se quedaría asombrado de todo lo que ya sabes hacer. Cuídalo, porque sigue viviendo dentro de ti."
+ },
+ {
   "id": "27-animo",
   "titulo": "UN MAL DÍA NO ES UNA MALA VIDA",
   "texto": "Si hoy no tuviste un buen día, no pasa nada. Un mal día no es una mala vida. Mañana tienes otra oportunidad, limpia, sin errores todavía. Duerme, descansa, y vuelve con más fuerza. Lo estás haciendo mejor de lo que crees."
+ },
+ {
+  "id": "lista-empezar-habito",
+  "formato": "lista",
+  "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO",
+  "texto": "Tres pasos para que un hábito dure. Primero, hazlo tan fácil que no puedas negarte. Segundo, únelo a algo que ya haces cada día, como tu café. Tercero, si fallas una vez, vuelve al día siguiente sin castigarte. No gana quien empieza con más fuerza, gana quien regresa."
  },
  {
   "id": "28-proposito",
@@ -140,9 +164,21 @@
   "texto": "Naciste con algo que nadie más tiene. Tu forma de ver el mundo, tu historia, tu manera de querer. No lo escondas por miedo a lo que digan. El mundo no necesita otra copia. Necesita a la persona que eres tú."
  },
  {
+  "id": "reto-cinco-minutos",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: SOLO CINCO MINUTOS",
+  "texto": "Tu reto de hoy dura cinco minutos. Elige eso que llevas semanas dejando para después. Pon un temporizador y empieza. Cuando suene, puedes parar sin culpa. Pero es muy probable que quieras seguir, porque lo difícil nunca fue la tarea. Lo difícil era dar el primer paso."
+ },
+ {
   "id": "29-valentia",
   "titulo": "SER VALIENTE NO ES NO TENER MIEDO",
   "texto": "Ser valiente no es no tener miedo. Es levantarte, con miedo y todo, y seguir. Cada vez que lo haces, el miedo pierde un poco de poder. Y tú ganas un poco más de confianza. Hoy, sé valiente, aunque sea solo por un momento."
+ },
+ {
+  "id": "pregunta-sin-miedo",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO?",
+  "texto": "¿Qué harías si no tuvieras miedo? No contestes rápido. La primera respuesta que te vino a la cabeza es la importante. Tal vez es un cambio, una conversación o un viaje. No tienes que hacerlo hoy. Pero ya sabes hacia dónde mira tu corazón, y eso no es poco."
  },
  {
   "id": "30-decision",
@@ -150,9 +186,21 @@
   "texto": "Un nuevo año no cambia tu vida, pero tus decisiones sí. No esperes a enero para empezar. Empieza hoy, en este momento, con lo que tienes. Las mejores historias no comienzan con fuegos artificiales. Comienzan con una decisión tranquila."
  },
  {
+  "id": "lista-mal-dia",
+  "formato": "lista",
+  "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL",
+  "texto": "Si hoy es un día difícil, prueba esto. Primero, baja la exigencia, hoy basta con lo esencial. Segundo, sal a caminar un rato, aunque no tengas ganas. Tercero, escríbele a alguien que te haga bien. No vas a arreglarlo todo hoy, pero puedes hacer que pese un poco menos."
+ },
+ {
   "id": "31-empieza",
   "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO",
   "texto": "No esperes a sentirte listo. Nadie se siente listo la primera vez. La seguridad no llega antes de empezar, llega mientras avanzas. Da un paso pequeño hoy, aunque salga torcido. Lo torcido se arregla. Lo que nunca empiezas, no."
+ },
+ {
+  "id": "reto-sin-quejas",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: UN DÍA SIN QUEJARTE",
+  "texto": "El reto de hoy parece fácil, y no lo es. Pasa el resto del día sin quejarte. Si se te escapa una queja, no pasa nada, cámbiala por una solución o por un silencio. Vas a descubrir cuánta energía se te iba en palabras que no arreglaban nada."
  },
  {
   "id": "32-descanso-merecido",
@@ -160,9 +208,21 @@
   "texto": "Descansar no es rendirse. Tu cuerpo y tu mente no son máquinas. Parar un día puede salvarte de abandonar para siempre. Respira, duerme, vuelve mañana. El camino seguirá ahí, y tú llegarás con más fuerza."
  },
  {
+  "id": "pregunta-quien-llamar",
+  "formato": "pregunta",
+  "titulo": "¿A QUIÉN TIENES QUE LLAMAR HOY?",
+  "texto": "¿A quién tienes que llamar hoy? Hay alguien en quien pensaste al escuchar la pregunta. Siempre creemos que habrá tiempo, que será la semana que viene. No hace falta una razón especial. Un simple cómo estás puede cambiarle el día a los dos."
+ },
+ {
   "id": "33-envidia",
   "titulo": "LA ENVIDIA TE ENSEÑA LO QUE QUIERES",
   "texto": "Cuando el logro de otro te duela, no te castigues. Pregúntate qué te está diciendo. Quizás te muestra algo que tú también deseas. Usa esa señal como mapa, no como veneno. Su victoria no te quita la tuya."
+ },
+ {
+  "id": "lista-dejar-aplazar",
+  "formato": "lista",
+  "titulo": "3 TRUCOS PARA DEJAR DE APLAZARLO TODO",
+  "texto": "Tres trucos para dejar de aplazar. Primero, divide la tarea hasta que el primer paso parezca ridículo de fácil. Segundo, pon el teléfono en otra habitación. Tercero, trabaja solo diez minutos y luego decide si sigues. Casi siempre lo más pesado era empezar."
  },
  {
   "id": "34-uno-por-ciento",
@@ -170,9 +230,21 @@
   "texto": "No necesitas cambiar tu vida en una noche. Mejora un poco hoy. Una página, una caminata, una llamada pendiente. Parece poco, pero en un año ese poco se convierte en otra persona."
  },
  {
+  "id": "reto-caminar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: CAMINA SIN TELÉFONO",
+  "texto": "Hoy te reto a caminar quince minutos sin teléfono. Sin música, sin mensajes, solo tú y tus pasos. Mira el cielo, los árboles, la gente que pasa. Al principio vas a sentir que te falta algo. Después vas a escuchar algo que hace tiempo no escuchabas, tus propios pensamientos."
+ },
+ {
   "id": "35-decir-no",
   "titulo": "APRENDE A DECIR QUE NO",
   "texto": "Cada vez que dices que sí a todo, te dices que no a ti. No tienes que explicar demasiado. Un no amable también es respeto. Quien te quiere de verdad lo entenderá."
+ },
+ {
+  "id": "pregunta-que-cargas",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ ESTÁS CARGANDO QUE NO ES TUYO?",
+  "texto": "¿Qué estás cargando que no es tuyo? A veces llevamos culpas, enfados y expectativas que nos dieron otros. Las cargamos tanto tiempo que ya nos parecen propias. Mira bien lo que llevas en la espalda. Lo que no te pertenece, puedes devolverlo sin pedir perdón."
  },
  {
   "id": "36-critica",
@@ -180,9 +252,21 @@
   "texto": "Habrá gente que no entienda tu camino. Algunos opinarán sin haberlo intentado nunca. Escucha lo que te sirva y suelta lo demás. No construyas tu vida para quien solo mira desde la grada."
  },
  {
+  "id": "lista-senales-creces",
+  "formato": "lista",
+  "titulo": "3 SEÑALES DE QUE ESTÁS CRECIENDO",
+  "texto": "Tres señales de que estás creciendo. Primero, cosas que antes te enfurecían ahora las dejas pasar. Segundo, dices que no sin sentir tanta culpa. Tercero, te importa más estar en paz que tener la razón. Crecer no siempre se nota en un espejo, se nota en cómo reaccionas."
+ },
+ {
   "id": "37-pasado",
   "titulo": "NO ERES TUS ERRORES",
   "texto": "Te equivocaste, como todos. Pero un error es algo que hiciste, no lo que eres. Aprende, pide perdón si hace falta, y sigue. Castigarte para siempre no repara nada."
+ },
+ {
+  "id": "reto-carta",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: ESCRÍBELE A TU YO DEL FUTURO",
+  "texto": "Tu reto de hoy es escribir una carta. Va dirigida a ti, dentro de un año. Cuéntate qué te preocupa, qué sueñas y qué vas a intentar. Guárdala donde puedas encontrarla. Cuando la leas, te vas a sorprender de cuántas cosas que hoy pesan ya habrán pasado."
  },
  {
   "id": "38-miedo-fallar",
@@ -190,9 +274,21 @@
   "texto": "Imagina que fallas. Aprenderías algo y podrías intentarlo otra vez. Ahora imagina que nunca lo intentas. Esa duda te va a acompañar años. Fallar duele un rato. No intentarlo pesa mucho más."
  },
  {
+  "id": "pregunta-ultima-vez",
+  "formato": "pregunta",
+  "titulo": "¿CUÁNDO FUE LA ÚLTIMA VEZ QUE DISFRUTASTE?",
+  "texto": "¿Cuándo fue la última vez que perdiste la noción del tiempo? Eso que hacías y te hacía olvidar el reloj dice mucho de ti. Quizás lo dejaste por falta de tiempo o por vergüenza. Búscale un hueco esta semana. No todo lo que haces tiene que ser útil para tener valor."
+ },
+ {
   "id": "39-disciplina",
   "titulo": "HAZLO AUNQUE NO TENGAS GANAS",
   "texto": "Las ganas no siempre aparecen. Hazlo corto, hazlo lento, pero hazlo. Muchas veces la motivación llega después de empezar. Los días sin ganas son los que más te construyen."
+ },
+ {
+  "id": "lista-recuperar-confianza",
+  "formato": "lista",
+  "titulo": "3 FORMAS DE RECUPERAR LA CONFIANZA",
+  "texto": "Tres formas de volver a confiar en ti. Primero, cumple hoy una promesa muy pequeña. Segundo, haz una lista de lo que ya superaste. Tercero, deja de contarte la historia de que siempre fallas. La confianza no se piensa, se construye con pruebas, y hoy puedes sumar una."
  },
  {
   "id": "40-solo-hoy",
@@ -200,9 +296,21 @@
   "texto": "No cargues todo el año sobre tus hombros. Hoy no tienes que resolver tu vida entera. Solo el siguiente paso. Y mañana, otro. Así se cruzan las montañas."
  },
  {
+  "id": "reto-ordenar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: ORDENA UN SOLO RINCÓN",
+  "texto": "El reto de hoy cabe en un cajón. Elige un rincón pequeño de tu casa y ordénalo. Tira lo que no sirve, guarda lo que quieres. No es por el cajón. Es para recordarte que cuando todo parece un caos, todavía puedes poner orden en algo."
+ },
+ {
   "id": "41-amor-propio",
   "titulo": "HÁBLATE COMO A UN AMIGO",
   "texto": "Si un amigo se equivocara, no le dirías que no vale nada. Entonces, por qué te lo dices a ti. Trátate con la misma paciencia. Tú también mereces tu cariño."
+ },
+ {
+  "id": "pregunta-exito",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ ES EL ÉXITO PARA TI?",
+  "texto": "¿Qué es el éxito para ti? No para tu familia, ni para tus amigos, ni para internet. Para ti. Puede que sea dormir tranquilo, tener tiempo o trabajar con las manos. Si no lo defines tú, vas a pasar la vida persiguiendo el sueño de otra persona."
  },
  {
   "id": "42-ritmo",
@@ -210,9 +318,21 @@
   "texto": "Algunos empiezan a los veinte, otros a los cincuenta. No existe un reloj igual para todos. Lo importante no es cuándo llegas, sino no quedarte sentado. Tu momento puede estar empezando ahora."
  },
  {
+  "id": "lista-soltar-preocupacion",
+  "formato": "lista",
+  "titulo": "3 PREGUNTAS CUANDO ALGO TE PREOCUPA",
+  "texto": "Cuando algo te preocupe, hazte tres preguntas. Primero, si depende de ti o no. Segundo, qué puedes hacer hoy, aunque sea mínimo. Tercero, si te va a importar igual dentro de cinco años. Muchas preocupaciones se hacen pequeñas cuando las miras de frente."
+ },
+ {
   "id": "43-pedir-ayuda",
   "titulo": "PEDIR AYUDA ES DE VALIENTES",
   "texto": "No tienes que poder con todo en silencio. Contar lo que te pasa no te hace débil. Busca a alguien de confianza, o a un profesional. A veces una conversación cambia el peso de todo."
+ },
+ {
+  "id": "reto-perdonar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: PERDÓNATE UNA COSA",
+  "texto": "Hoy te propongo un reto difícil. Piensa en un error viejo que todavía te reprochas. Ahora dite que hiciste lo que pudiste con lo que sabías entonces. No significa que estuvo bien. Significa que ya no vas a seguir pagando por ello todos los días de tu vida."
  },
  {
   "id": "44-semillas",
@@ -220,9 +340,21 @@
   "texto": "Plantas una semilla y al día siguiente no ves nada. Eso no significa que no pase nada. Debajo de la tierra ya están creciendo las raíces. Sigue regando."
  },
  {
+  "id": "pregunta-un-ano",
+  "formato": "pregunta",
+  "titulo": "¿DÓNDE ESTABAS HACE UN AÑO?",
+  "texto": "¿Dónde estabas hace un año? Recuerda qué te quitaba el sueño en aquel momento. Muchas de esas cosas ya se resolvieron, o ya no duelen igual. Lo de hoy también va a cambiar de tamaño. Ten paciencia contigo, porque te estás moviendo aunque no lo notes."
+ },
+ {
   "id": "45-telefono",
   "titulo": "DEJA EL TELÉFONO UN RATO",
   "texto": "Miras la vida de otros y se te olvida la tuya. Apaga la pantalla una hora. Camina, lee, habla con alguien de tu casa. Tu vida está pasando aquí, no en el dedo que desliza."
+ },
+ {
+  "id": "lista-decirte-hoy",
+  "formato": "lista",
+  "titulo": "3 FRASES PARA DECIRTE HOY",
+  "texto": "Hay tres frases que mereces escuchar hoy. Primero, estoy haciendo lo mejor que puedo con lo que tengo. Segundo, equivocarme no me quita valor. Tercero, puedo empezar otra vez las veces que haga falta. Dilas en voz baja si te da vergüenza, pero dilas."
  },
  {
   "id": "46-palabra",
@@ -230,9 +362,21 @@
   "texto": "Cada promesa que cumples contigo suma confianza. Empieza con una pequeña. Levantarte a tu hora, beber agua, ordenar tu mesa. Cuando te cumples, empiezas a creerte capaz."
  },
  {
+  "id": "reto-escuchar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: ESCUCHA DE VERDAD",
+  "texto": "Tu reto de hoy es escuchar. En tu próxima conversación, no interrumpas, no des consejos y no mires el teléfono. Solo escucha hasta el final. Hay personas que llevan mucho tiempo esperando que alguien lo haga. Puede ser el mejor regalo que des hoy, y no cuesta dinero."
+ },
+ {
   "id": "47-cerrar",
   "titulo": "CERRAR UNA PUERTA TAMBIÉN DUELE",
   "texto": "Irse de un lugar que ya no te hace bien cuesta. Vas a dudar y a extrañar. Pero quedarte por miedo cuesta más. Lo nuevo necesita espacio para llegar."
+ },
+ {
+  "id": "pregunta-que-esperas",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ ESTÁS ESPERANDO?",
+  "texto": "¿Qué estás esperando para empezar? Tal vez un permiso, una señal o un momento perfecto. Te lo digo con cariño, puede que nada de eso llegue. El permiso te lo das tú. Haz hoy una versión pequeña, imperfecta y real. Mañana ya no estarás en el mismo lugar."
  },
  {
   "id": "48-comparar-ayer",
@@ -240,9 +384,21 @@
   "texto": "Hace un año había cosas que no sabías hacer. Míralas ahora. Ese es el único marcador que importa. Si hoy eres un poco mejor que ayer, vas bien."
  },
  {
+  "id": "lista-ladrones-tiempo",
+  "formato": "lista",
+  "titulo": "3 COSAS QUE TE ROBAN LA PAZ",
+  "texto": "Tres cosas que te roban la paz sin que lo notes. Primero, querer caerle bien a todo el mundo. Segundo, imaginar discusiones que nunca ocurrieron. Tercero, revisar una y otra vez lo que hacen los demás. Suelta una esta semana, solo una, y mira cuánto espacio te queda."
+ },
+ {
   "id": "49-ansiedad",
   "titulo": "RESPIRA ANTES DE DECIDIR",
   "texto": "Cuando todo se acelera, no decidas todavía. Toma aire despacio, cuatro veces. La mayoría de las urgencias no lo son tanto. Con calma se ve lo que con miedo se esconde."
+ },
+ {
+  "id": "reto-decir-si",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: HAZ ALGO POR PRIMERA VEZ",
+  "texto": "Hoy te reto a hacer algo por primera vez. Un camino distinto, una receta nueva, hablar con alguien que solo saludas. No tiene que ser grande. Cada vez que pruebas algo nuevo, le enseñas a tu miedo que lo desconocido no siempre es peligroso."
  },
  {
   "id": "50-oportunidad",
@@ -250,9 +406,21 @@
   "texto": "No te quedes esperando el golpe de suerte. Escribe ese mensaje, muestra tu trabajo, toca esa puerta. Muchas dirán que no. Solo necesitas una que diga que sí."
  },
  {
+  "id": "pregunta-hablarias",
+  "formato": "pregunta",
+  "titulo": "¿LE HABLARÍAS ASÍ A ALGUIEN QUE QUIERES?",
+  "texto": "¿Le hablarías así a alguien que quieres? Piensa en lo último que te dijiste cuando te equivocaste. Seguramente fue duro, y seguramente fue injusto. Prueba a repetirlo con la voz que usas para consolar a un amigo. Vas a pasar toda la vida contigo, hazte buena compañía."
+ },
+ {
   "id": "51-agradecer",
   "titulo": "AGRADECE ANTES DE PEDIR",
   "texto": "Hoy despertaste. Hay alguien que te quiere, algo que sabes hacer, un plato en la mesa. No es todo lo que sueñas, pero es un buen lugar para empezar. Desde la gratitud se camina más ligero."
+ },
+ {
+  "id": "lista-ordenar-mente",
+  "formato": "lista",
+  "titulo": "3 PASOS CUANDO TODO TE SUPERA",
+  "texto": "Cuando todo te supera, haz esto. Primero, para y respira despacio durante un minuto. Segundo, escribe todo lo que tienes pendiente, sin ordenarlo. Tercero, elige solo una cosa y empieza por ahí. La cabeza no se calma pensando más, se calma viendo un camino."
  },
  {
   "id": "52-orgullo",
@@ -260,9 +428,21 @@
   "texto": "Has seguido adelante en días que nadie vio. Nadie te dio una medalla por levantarte. Te la mereces igual. Reconoce tu esfuerzo, aunque todavía no hayas llegado."
  },
  {
+  "id": "reto-cumplido",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: DI ALGO BUENO",
+  "texto": "El reto de hoy es decir en voz alta algo bueno. Siempre pensamos cosas bonitas de los demás y casi nunca las decimos. Hoy dile a alguien qué admiras de él o de ella. Que sea verdad, y que sea concreto. Hay palabras que una persona recuerda durante años."
+ },
+ {
   "id": "53-perfeccion",
   "titulo": "HECHO ES MEJOR QUE PERFECTO",
   "texto": "Llevas meses puliendo lo que nadie ha visto. Muéstralo. Te van a corregir, y vas a mejorar. Lo perfecto que se queda guardado no ayuda a nadie."
+ },
+ {
+  "id": "pregunta-orgullo-hoy",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ HICISTE HOY QUE NADIE VIO?",
+  "texto": "¿Qué hiciste hoy que nadie vio? Tal vez aguantaste un mal momento, cuidaste a alguien o te levantaste sin fuerzas. Nadie te va a dar un premio por eso. Pero cuenta, y cuenta mucho. Las personas más fuertes suelen tener victorias que no le cuentan a nadie."
  },
  {
   "id": "54-energia",
@@ -270,9 +450,21 @@
   "texto": "Hay personas que te dejan con ganas de intentar. Y otras que te apagan sin darse cuenta. Fíjate cómo quedas después de estar con cada una. Tu compañía también decide tu camino."
  },
  {
+  "id": "lista-buenos-amigos",
+  "formato": "lista",
+  "titulo": "3 SEÑALES DE UN BUEN AMIGO",
+  "texto": "Tres señales de que alguien es buen amigo. Primero, se alegra de verdad cuando te va bien. Segundo, te dice la verdad sin humillarte. Tercero, sigue ahí cuando no tienes nada que ofrecer. Si pensaste en alguien, no esperes a mañana para darle las gracias."
+ },
+ {
   "id": "55-duda",
   "titulo": "LA DUDA NO ES UNA ORDEN",
   "texto": "Tu cabeza puede decirte que no vas a poder. Escuchar esa voz no te obliga a obedecerla. Puedes dudar y avanzar al mismo tiempo. Los hechos le van a responder."
+ },
+ {
+  "id": "reto-lista-logros",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: ESCRIBE DIEZ LOGROS",
+  "texto": "Tu reto de hoy necesita papel y lápiz. Escribe diez cosas que hayas logrado en tu vida. Cuentan las pequeñas, como aprender a cocinar o superar una despedida. Seguramente a mitad de la lista creas que no hay más. Sigue buscando. Has hecho mucho más de lo que recuerdas."
  },
  {
   "id": "56-lunes",
@@ -280,9 +472,21 @@
   "texto": "El lunes, el mes que viene, el año nuevo. Siempre hay una fecha mejor en el futuro. La única que tienes es esta. Haz cinco minutos ahora y ya habrás empezado."
  },
  {
+  "id": "pregunta-dejar-ir",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ NECESITAS DEJAR IR?",
+  "texto": "¿Qué necesitas dejar ir este mes? Puede ser una rabia vieja, una costumbre o una idea de cómo debía ser tu vida. Soltar no quiere decir que no importó. Quiere decir que ya cumplió su parte. Las manos cerradas no pueden recibir nada nuevo."
+ },
+ {
   "id": "57-cicatriz",
   "titulo": "TUS CICATRICES CUENTAN QUE SEGUISTE",
   "texto": "Hay cosas que te rompieron un poco. Y aun así aquí estás. No tienes que esconder lo que viviste. De ahí sale la fuerza con la que un día vas a levantar a otro."
+ },
+ {
+  "id": "lista-metas-claras",
+  "formato": "lista",
+  "titulo": "3 PASOS PARA CUMPLIR UNA META",
+  "texto": "Tres pasos para que una meta no se quede en deseo. Primero, escríbela en una sola frase. Segundo, pregúntate qué harías esta semana si fuera en serio. Tercero, pon un día y una hora, como si fuera una cita. Lo que no tiene lugar en tu calendario casi nunca pasa."
  },
  {
   "id": "58-foco",
@@ -290,9 +494,21 @@
   "texto": "Quieres hacerlo todo y terminas sin hacer nada. Elige una sola. Dale media hora sin interrupciones. Cuando la termines, pasa a la siguiente."
  },
  {
+  "id": "reto-apagar-pantalla",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: UNA HORA SIN PANTALLAS",
+  "texto": "Esta noche te reto a algo distinto. Apaga las pantallas una hora antes de dormir. Lee, conversa, prepara la ropa de mañana o simplemente no hagas nada. Te va a parecer mucho tiempo. Justo esa hora que creías no tener estaba escondida ahí, esperándote."
+ },
+ {
   "id": "59-esperanza",
   "titulo": "ALGO BUENO PUEDE ESTAR EN CAMINO",
   "texto": "Hoy no ves la salida, y lo entiendo. Pero tampoco sabías que ibas a superar lo de antes. La vida cambia en días que parecían normales. Quédate a verlo."
+ },
+ {
+  "id": "pregunta-gente-cerca",
+  "formato": "pregunta",
+  "titulo": "¿CÓMO TE SIENTES DESPUÉS DE VERLOS?",
+  "texto": "¿Cómo te sientes después de ver a tus amigos? Con algunos vuelves a casa con más ganas de vivir. Con otros vuelves cansado y sin saber por qué. Tu cuerpo suele darse cuenta antes que tú. Escúchalo cuando elijas con quién pasar tu tiempo."
  },
  {
   "id": "60-humildad",
@@ -300,9 +516,21 @@
   "texto": "El que pregunta parece no saber un minuto. El que no pregunta se queda sin saber toda la vida. Acércate a quien ya lo hizo. Aprender de otros también es inteligencia."
  },
  {
+  "id": "lista-despues-fallar",
+  "formato": "lista",
+  "titulo": "3 COSAS QUE HACER DESPUÉS DE FALLAR",
+  "texto": "Fallaste, y ahora qué. Primero, permítete estar triste un rato, es normal. Segundo, escribe qué harías distinto la próxima vez. Tercero, pon fecha al siguiente intento antes de que el miedo decida por ti. Un error bien mirado vale más que un éxito por casualidad."
+ },
+ {
   "id": "61-excusa-edad",
   "titulo": "NI MUY JOVEN NI MUY MAYOR",
   "texto": "Te dirán que todavía es pronto o que ya es tarde. Las dos frases sirven para no moverse. Con la edad que tienes puedes aprender algo nuevo este mes. Elige qué."
+ },
+ {
+  "id": "reto-pendiente",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: CIERRA ESO PENDIENTE",
+  "texto": "El reto de hoy es cerrar un asunto pendiente. Esa llamada, ese correo, esa conversación que llevas evitando. Lo piensas cada día y cada día pesa un poco más. Hazlo antes de que se acabe la tarde. Vas a sentir cómo se te quita un peso de encima."
  },
  {
   "id": "62-dinero",
@@ -310,9 +538,21 @@
   "texto": "No necesitas el mejor equipo para empezar. Usa tu teléfono, tu cuaderno, tus manos. Lo demás llega después. Muchos proyectos grandes empezaron en una mesa de cocina."
  },
  {
+  "id": "pregunta-historia",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ HISTORIA TE ESTÁS CONTANDO?",
+  "texto": "¿Qué historia te estás contando? Quizás es que no eres bueno para esto, o que siempre te pasa lo mismo. La repetiste tantas veces que te suena a verdad. Pero una historia se puede escribir de nuevo. Cambia una frase hoy, y mira qué ocurre con el resto."
+ },
+ {
   "id": "63-silencio",
   "titulo": "TRABAJA SIN ANUNCIARLO",
   "texto": "No hace falta contarle a todos lo que vas a hacer. Hazlo. Día tras día, sin ruido. Cuando se note, no tendrás que explicar nada."
+ },
+ {
+  "id": "lista-manana-tranquila",
+  "formato": "lista",
+  "titulo": "3 FORMAS DE EMPEZAR MEJOR LA MAÑANA",
+  "texto": "Tres formas de empezar mejor la mañana. Primero, no mires el teléfono en los primeros diez minutos. Segundo, bebe un vaso de agua y abre la ventana. Tercero, decide cómo quieres sentirte hoy, no solo qué tienes que hacer. Una mañana tranquila cambia el tono de todo el día."
  },
  {
   "id": "64-enojo",
@@ -320,9 +560,21 @@
   "texto": "En caliente se dicen cosas que luego pesan. Espera un rato antes de contestar. No es cobardía, es dominio. Tu tranquilidad vale más que ganar una discusión."
  },
  {
+  "id": "reto-ayudar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: AYUDA SIN QUE TE VEAN",
+  "texto": "Hoy te reto a hacer algo bueno en secreto. Ayuda a alguien y no se lo cuentes a nadie. Ni una foto, ni una publicación, ni una indirecta. Hay una alegría muy tranquila en hacer el bien sin esperar aplausos. Pruébala hoy y dime si no tengo razón."
+ },
+ {
   "id": "65-hijos",
   "titulo": "ALGUIEN APRENDE MIRÁNDOTE",
   "texto": "Quizás no lo sabes, pero alguien te observa. Un hijo, un hermano, un sobrino. Cada vez que te levantas, le enseñas que se puede. Sigue, también por eso."
+ },
+ {
+  "id": "pregunta-suficiente",
+  "formato": "pregunta",
+  "titulo": "¿CUÁNDO VA A SER SUFICIENTE?",
+  "texto": "¿Cuándo va a ser suficiente para ti? Llegas a una meta y enseguida pones otra más lejos. Querer más está bien, pero también hay que saber llegar. Párate un momento en el lugar donde estás. Hace unos años, este lugar era el sueño."
  },
  {
   "id": "66-rutina",
@@ -330,9 +582,21 @@
   "texto": "No todos los días serán emocionantes. La mayoría serán normales. Ahí es donde se construyen las cosas importantes. Repite lo bueno hasta que sea parte de ti."
  },
  {
+  "id": "lista-cosas-no-controlas",
+  "formato": "lista",
+  "titulo": "3 COSAS QUE NO TIENES QUE CARGAR",
+  "texto": "Hay tres cosas que no te toca cargar. Primero, la opinión que otros tengan de ti. Segundo, los errores que cometió otra persona. Tercero, un pasado que ya no puedes cambiar. Ya llevas bastante con lo tuyo. Deja esa mochila en el suelo y sigue más ligero."
+ },
+ {
   "id": "67-soltar-control",
   "titulo": "NO TODO DEPENDE DE TI",
   "texto": "Haz tu parte lo mejor que puedas. Lo demás no está en tus manos. No puedes mandar sobre el clima, ni sobre lo que otros piensan. Soltar eso te devuelve la paz."
+ },
+ {
+  "id": "reto-respirar",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: PARA UN MINUTO",
+  "texto": "Tu reto empieza ahora mismo. Relaja los hombros. Suelta la mandíbula. Toma aire despacio por la nariz y suéltalo más despacio todavía. Repítelo tres veces, sin prisa. Quizás no te habías dado cuenta de la tensión que llevabas. Regálate este minuto cada vez que el día se complique."
  },
  {
   "id": "68-volver",
@@ -340,9 +604,21 @@
   "texto": "Lo dejaste, pasaron meses, y te da vergüenza retomar. No la tengas. Volver no borra lo que ya sabías. Empieza hoy desde donde estés."
  },
  {
+  "id": "pregunta-aprendiste",
+  "formato": "pregunta",
+  "titulo": "¿QUÉ TE ENSEÑÓ LO QUE MÁS TE DOLIÓ?",
+  "texto": "¿Qué te enseñó lo que más te dolió? No tenías que pasar por eso, y no hace falta agradecerlo. Pero algo aprendiste de ti en esos días. Tal vez a poner límites, tal vez a pedir ayuda. Ese aprendizaje es tuyo, y nadie te lo puede quitar."
+ },
+ {
   "id": "69-corazon",
   "titulo": "SE PUEDE SEGUIR CON EL CORAZÓN ROTO",
   "texto": "Hay pérdidas que no se superan en una semana. Llora lo que tengas que llorar. No te exijas sonreír. Un día a la vez, el dolor va dejando sitio para vivir."
+ },
+ {
+  "id": "lista-aprender-algo",
+  "formato": "lista",
+  "titulo": "3 CLAVES PARA APRENDER ALGO NUEVO",
+  "texto": "Tres claves para aprender cualquier cosa. Primero, acepta que al principio lo vas a hacer mal. Segundo, practica poco, pero casi todos los días. Tercero, explícaselo a alguien, así descubres lo que aún no entiendes. Todos los que hoy admiras fueron torpes el primer día."
  },
  {
   "id": "70-meta",
@@ -350,9 +626,21 @@
   "texto": "Escribe en un papel lo que quieres. Ponlo donde lo mires cada mañana. Luego anota un paso para esta semana. Un sueño con fecha empieza a parecer un plan."
  },
  {
+  "id": "reto-pedir",
+  "formato": "reto",
+  "titulo": "RETO DE HOY: PIDE LO QUE NECESITAS",
+  "texto": "El reto de hoy es pedir algo que necesitas. Un consejo, un abrazo, un rato de silencio, una mano con el trabajo. Los demás no pueden adivinar lo que te callas. Tal vez te digan que no, y no pasa nada. Pero tal vez estaban esperando que se lo pidieras."
+ },
+ {
   "id": "71-gentileza",
   "titulo": "SÉ AMABLE, TODOS CARGAN ALGO",
   "texto": "La persona que te atendió mal quizás tuvo un día horrible. No sabes lo que lleva cada uno. Una palabra amable cuesta nada. Y a veces sostiene a alguien."
+ },
+ {
+  "id": "pregunta-recordar",
+  "formato": "pregunta",
+  "titulo": "¿CÓMO QUIERES QUE TE RECUERDEN?",
+  "texto": "¿Cómo quieres que te recuerden? Casi nadie responde con un cargo o con una cifra. Pensamos en cariño, en risas, en haber estado cuando hacía falta. Entonces ya sabes qué es lo importante. Dedícale hoy un rato, aunque la lista de tareas siga siendo larga."
  },
  {
   "id": "72-trabajo",

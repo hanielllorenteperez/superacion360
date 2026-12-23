@@ -1,5 +1,5 @@
 {
- "_nota": "APAGADA hasta que el sobrino dé el permiso de YouTube y Haniel apruebe. Poner true para encenderla. horas_utc = cuándo se hace público cada Short (UTC; Argentina/Brasil = -3, México = -6, España = +1).",
+ "_nota": "activa: true = encendida, false = apagada. horas_utc = cuándo se hace público cada Short (UTC; Argentina/Brasil = -3, México = -6, España = +1).",
  "activa": true,
  "por_dia": 2,
  "modo": "programado",

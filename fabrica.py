@@ -18,6 +18,12 @@ def guardar_estado(e):
     ESTADO.write_text(json.dumps(e, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def cierre(base, b):
+    """La frase final cambia según el formato y el guion (siempre la misma para el mismo guion)."""
+    ops = base.get("ctas", {}).get(b.get("formato", "frase")) or [base["cta"]]
+    return ops[sum(map(ord, b["id"])) % len(ops)]
+
+
 def preparar(n):
     banco = json.loads((AQUI / "guiones" / "banco.json").read_text(encoding="utf-8"))
     est = leer_estado()
@@ -28,7 +34,8 @@ def preparar(n):
     if not elegidos:
         raise SystemExit("No quedan guiones nuevos en guiones/banco.json")
     base = json.loads((AQUI / "guiones" / "base.json").read_text(encoding="utf-8"))
-    base["videos"] = [{"id": b["id"], "texto": b["texto"]} for b in elegidos]
+    base["videos"] = [{"id": b["id"], "texto": b["texto"], "formato": b.get("formato", "frase"),
+                       "cta": cierre(base, b)} for b in elegidos]
     (AQUI / "guiones" / "frases.json").write_text(json.dumps(base, ensure_ascii=False, indent=1), encoding="utf-8")
     hoy = AQUI / "guiones" / "hoy"
     hoy.mkdir(exist_ok=True)

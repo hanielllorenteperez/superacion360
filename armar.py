@@ -1,6 +1,6 @@
 """Reparte fondos y música SIN repetir: cada vídeo coge los menos usados hasta ahora (memoria.json).
 Uso: python armar.py   (después de voz.py) -> public/frases/<id>.json con fondos y música"""
-import json, subprocess, sys
+import hashlib, json, subprocess, sys
 from pathlib import Path
 
 AQUI = Path(__file__).parent
@@ -11,6 +11,12 @@ for k in ("fondos", "musica", "subs", "gancho", "grade", "acento", "zoom", "barr
 fondos = sorted(p.stem for p in (AQUI / "public" / "fondos").glob("*.mp4"))
 musicas = sorted(p.stem for p in (AQUI / "public" / "musica").glob("*.mp3"))
 TOMAS = 5
+# lo recién añadido empieza un poco por debajo de lo ya usado: sale antes, pero mezclado con lo de siempre
+for fam, lista in (("fondos", fondos), ("musica", musicas)):
+    if mem[fam]:
+        suelo = max(0, min(mem[fam].values()) - 1)
+        for x in lista:
+            mem[fam].setdefault(x, suelo)
 ESTILOS = {  # cada vídeo coge, de cada familia, lo menos usado hasta ahora
     "subs": ["karaoke", "pildora", "caja", "cine"],
     "gancho": ["caja", "titular", "nota", "comillas"],
@@ -28,8 +34,9 @@ def dur(f):
 
 
 def menos_usados(lista, uso, n):
-    # menos usados primero; a igualdad, el orden de la lista rotado por el total (para variar)
-    orden = sorted(lista, key=lambda x: (uso.get(x, 0), (lista.index(x) - sum(uso.values())) % len(lista)))
+    # menos usados primero; a igualdad, orden mezclado que cambia en cada vuelta (para no repetir las mismas combinaciones)
+    total = sum(uso.values())
+    orden = sorted(lista, key=lambda x: (uso.get(x, 0), hashlib.md5(f"{x}{total}".encode()).hexdigest()))
     return orden[:n]
 
 
