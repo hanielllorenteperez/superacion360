@@ -17,3 +17,4 @@ Shorts de frases de motivación y superación (paisaje + voz + música), para hi
 ## Sonar como una persona (23/12/2026)
 - Varía saludo, estructura y cierre; nunca repitas la misma frase aunque el resultado sea igual.
 - Primero preguntas y comentarios que discutan una respuesta, luego gente nueva; máximo 2 respuestas al mismo usuario por día.
+- Tope: 20 respuestas al día (no subirlo sin permiso de Haniel). Si sale `quotaExceeded`, bajar a 15; si YouTube avisa de spam, volver a 7.
