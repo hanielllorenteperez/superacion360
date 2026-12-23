@@ -52,3 +52,7 @@
 ### 2026-12-22 02:01 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/50948711194)
 - NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER → https://youtube.com/shorts/yNeQPQrL2FQ (público el 2026-12-22T23:00:00.000Z UTC)
 - SAL DE LO CÓMODO, VALE LA PENA → https://youtube.com/shorts/pE-I_O7hiTk (público el 2026-12-23T14:00:00.000Z UTC)
+
+### 2026-12-23 16:07 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/51375585494)
+- MIRA TODO LO QUE YA LOGRASTE → https://youtube.com/shorts/8a_C3jxcTKw (público el 2026-12-23T23:00:00.000Z UTC)
+- CADA MAÑANA ELIGES QUIÉN VAS A SER → https://youtube.com/shorts/Xj5CavxtJQw (público el 2026-12-24T14:00:00.000Z UTC)

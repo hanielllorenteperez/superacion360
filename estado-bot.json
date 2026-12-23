@@ -20,7 +20,9 @@
   "18-paciencia",
   "19-excusas",
   "20-mejor",
-  "21-cambios"
+  "21-cambios",
+  "22-gratitud",
+  "23-elegir"
  ],
  "shorts": [
   {
@@ -190,6 +192,22 @@
    "url": "https://youtube.com/shorts/pE-I_O7hiTk",
    "modo": "programado",
    "publica": "2026-12-23T14:00:00.000Z"
+  },
+  {
+   "nombre": "22-gratitud",
+   "fecha": "2026-12-23T16:07:51.000Z",
+   "titulo": "MIRA TODO LO QUE YA LOGRASTE",
+   "url": "https://youtube.com/shorts/8a_C3jxcTKw",
+   "modo": "programado",
+   "publica": "2026-12-23T23:00:00.000Z"
+  },
+  {
+   "nombre": "23-elegir",
+   "fecha": "2026-12-23T16:07:53.000Z",
+   "titulo": "CADA MAÑANA ELIGES QUIÉN VAS A SER",
+   "url": "https://youtube.com/shorts/Xj5CavxtJQw",
+   "modo": "programado",
+   "publica": "2026-12-24T14:00:00.000Z"
   }
  ]
 }
