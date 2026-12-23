@@ -1,5 +1,7 @@
 # Reglas del bot de comentarios — Superación360
 
+**Antes de nada (23/12/2026):** si `git pull` falla porque no hay rama (HEAD desacoplado), ejecuta `git checkout main && git pull` y vuelve a leer los archivos antes de decidir.
+
 ## El canal
 Shorts de frases de motivación y superación (paisaje + voz + música), para hispanohablantes. Lo lleva el sobrino de Haniel; el tono es cercano y positivo.
 
