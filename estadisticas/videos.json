@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-24T11:25:05Z",
+ "leido": "2026-12-24T19:13:23Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 49,
+  "suscriptores": 50,
   "suscriptores_ocultos": false,
-  "vistas": 13964,
-  "videos": 31
+  "vistas": 14012,
+  "videos": 32
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -63,7 +63,7 @@
   "KA3wkxiVw28": {
    "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS #shorts",
    "visible": "public",
-   "vistas": 468,
+   "vistas": 469,
    "likes": 21,
    "comentarios": 0,
    "ultimos": []
@@ -205,7 +205,7 @@
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
    "visible": "public",
-   "vistas": 1020,
+   "vistas": 1026,
    "likes": 47,
    "comentarios": 3,
    "ultimos": [
@@ -241,7 +241,7 @@
   "KIt6BGJvnoc": {
    "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
    "visible": "public",
-   "vistas": 173,
+   "vistas": 178,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -249,7 +249,7 @@
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
    "visible": "public",
-   "vistas": 890,
+   "vistas": 910,
    "likes": 60,
    "comentarios": 0,
    "ultimos": []
@@ -257,8 +257,8 @@
   "pE-I_O7hiTk": {
    "titulo": "SAL DE LO CÓMODO, VALE LA PENA #shorts",
    "visible": "public",
-   "vistas": 449,
-   "likes": 15,
+   "vistas": 456,
+   "likes": 16,
    "comentarios": 0,
    "ultimos": []
   },
@@ -272,6 +272,22 @@
   },
   "Xj5CavxtJQw": {
    "titulo": "CADA MAÑANA ELIGES QUIÉN VAS A SER #shorts",
+   "visible": "public",
+   "vistas": 297,
+   "likes": 18,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "FC1FyTyXOgY": {
+   "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "J2nprNQfAv8": {
+   "titulo": "3 COSAS QUE HACER ANTES DE DORMIR #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
