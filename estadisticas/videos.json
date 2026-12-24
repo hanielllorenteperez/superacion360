@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T19:34:19Z",
+ "leido": "2026-12-24T01:49:41Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 48,
   "suscriptores_ocultos": false,
   "vistas": 13492,
-  "videos": 30
+  "videos": 31
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -139,7 +139,7 @@
    "visible": "public",
    "vistas": 158,
    "likes": 14,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@JoanAtacho",
@@ -147,8 +147,8 @@
      "likes": 0,
      "fecha": "2026-12-20T00:37:49Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Me alegra mucho que te haya gustado! Hoy, un paso más 💪"
     }
    ]
   },
@@ -157,7 +157,7 @@
    "visible": "public",
    "vistas": 985,
    "likes": 39,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@norairenejulcacuarite3332",
@@ -165,8 +165,8 @@
      "likes": 0,
      "fecha": "2026-12-21T06:46:55Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"
     }
    ]
   },
@@ -189,7 +189,7 @@
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 1048,
+   "vistas": 1042,
    "likes": 24,
    "comentarios": 0,
    "ultimos": []
@@ -205,7 +205,7 @@
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
    "visible": "public",
-   "vistas": 1013,
+   "vistas": 1018,
    "likes": 47,
    "comentarios": 3,
    "ultimos": [
@@ -241,30 +241,30 @@
   "KIt6BGJvnoc": {
    "titulo": "LAS EXCUSAS NO TE LLEVAN A NINGÚN LADO #shorts",
    "visible": "public",
-   "vistas": 155,
-   "likes": 6,
+   "vistas": 164,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
    "visible": "public",
-   "vistas": 863,
-   "likes": 58,
+   "vistas": 876,
+   "likes": 59,
    "comentarios": 0,
    "ultimos": []
   },
   "pE-I_O7hiTk": {
    "titulo": "SAL DE LO CÓMODO, VALE LA PENA #shorts",
    "visible": "public",
-   "vistas": 405,
-   "likes": 13,
+   "vistas": 441,
+   "likes": 15,
    "comentarios": 0,
    "ultimos": []
   },
   "8a_C3jxcTKw": {
    "titulo": "MIRA TODO LO QUE YA LOGRASTE #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
