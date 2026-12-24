@@ -22,7 +22,9 @@
   "20-mejor",
   "21-cambios",
   "22-gratitud",
-  "23-elegir"
+  "23-elegir",
+  "24-esfuerzo",
+  "lista-antes-dormir"
  ],
  "shorts": [
   {
@@ -208,6 +210,22 @@
    "url": "https://youtube.com/shorts/Xj5CavxtJQw",
    "modo": "programado",
    "publica": "2026-12-24T14:00:00.000Z"
+  },
+  {
+   "nombre": "24-esfuerzo",
+   "fecha": "2026-12-24T16:03:18.000Z",
+   "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO",
+   "url": "https://youtube.com/shorts/FC1FyTyXOgY",
+   "modo": "programado",
+   "publica": "2026-12-24T23:00:00.000Z"
+  },
+  {
+   "nombre": "lista-antes-dormir",
+   "fecha": "2026-12-24T16:03:21.000Z",
+   "titulo": "3 COSAS QUE HACER ANTES DE DORMIR",
+   "url": "https://youtube.com/shorts/J2nprNQfAv8",
+   "modo": "programado",
+   "publica": "2026-12-25T14:00:00.000Z"
   }
  ]
 }
