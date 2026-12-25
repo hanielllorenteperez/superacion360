@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-25T01:44:17Z",
+ "leido": "2026-12-25T02:30:07Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 50,
   "suscriptores_ocultos": false,
-  "vistas": 14012,
+  "vistas": 14433,
   "videos": 33
  },
  "videos": {
@@ -257,7 +257,7 @@
   "pE-I_O7hiTk": {
    "titulo": "SAL DE LO CÓMODO, VALE LA PENA #shorts",
    "visible": "public",
-   "vistas": 460,
+   "vistas": 463,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -281,8 +281,8 @@
   "FC1FyTyXOgY": {
    "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO #shorts",
    "visible": "public",
-   "vistas": 25,
-   "likes": 0,
+   "vistas": 40,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
