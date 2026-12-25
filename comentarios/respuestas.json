@@ -1,13 +1,11 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-25",
  "responder": [
-  {"id": "Ugzur1Ee7d6fh1aUBZ14AaABAg", "texto": "¡Gracias por tu apoyo! Un paso hoy y ya estás más cerca 💪"},
-  {"id": "Ugw10RMes5GCV0a3hA94AaABAg", "texto": "¡Me alegra mucho que te haya gustado! Hoy, un paso más 💪"}
+  {
+   "id": "UgyoUZuo2_-HyeMncnJ4AaABAg",
+   "texto": "¡Qué alegría leer tu comentario! Sigue adelante, cada paso cuenta 💪"
+  }
  ],
  "avisar": [],
- "ignorar": [
-  {"id": "Ugy5D05h9wosBsifehl4AaABAg", "motivo": "Comentario religioso; las reglas piden no responder"},
-  {"id": "UgxIL7WdqjdPaY2H_xZ4AaABAg", "motivo": "Comentario religioso (Amén); no responder"},
-  {"id": "Ugx1CtHzajl9HvXZI5d4AaABAg", "motivo": "Comentario religioso; no responder"}
- ]
+ "ignorar": []
 }
