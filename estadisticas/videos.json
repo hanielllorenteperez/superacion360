@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-25T11:28:39Z",
+ "leido": "2026-12-25T18:57:57Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 50,
   "suscriptores_ocultos": false,
-  "vistas": 14433,
-  "videos": 33
+  "vistas": 14518,
+  "videos": 34
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -249,7 +249,7 @@
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
    "visible": "public",
-   "vistas": 919,
+   "vistas": 920,
    "likes": 60,
    "comentarios": 0,
    "ultimos": []
@@ -257,8 +257,8 @@
   "pE-I_O7hiTk": {
    "titulo": "SAL DE LO CÓMODO, VALE LA PENA #shorts",
    "visible": "public",
-   "vistas": 469,
-   "likes": 17,
+   "vistas": 474,
+   "likes": 18,
    "comentarios": 0,
    "ultimos": []
   },
@@ -281,13 +281,29 @@
   "FC1FyTyXOgY": {
    "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO #shorts",
    "visible": "public",
-   "vistas": 58,
+   "vistas": 57,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "J2nprNQfAv8": {
    "titulo": "3 COSAS QUE HACER ANTES DE DORMIR #shorts",
+   "visible": "public",
+   "vistas": 208,
+   "likes": 2,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "0wL5OjUeeKg": {
+   "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "JQgHKPPwv8A": {
+   "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
