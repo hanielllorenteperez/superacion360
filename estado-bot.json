@@ -24,7 +24,9 @@
   "22-gratitud",
   "23-elegir",
   "24-esfuerzo",
-  "lista-antes-dormir"
+  "25-tormenta",
+  "lista-antes-dormir",
+  "reto-gracias"
  ],
  "shorts": [
   {
@@ -226,6 +228,22 @@
    "url": "https://youtube.com/shorts/J2nprNQfAv8",
    "modo": "programado",
    "publica": "2026-12-25T14:00:00.000Z"
+  },
+  {
+   "nombre": "25-tormenta",
+   "fecha": "2026-12-25T16:05:19.000Z",
+   "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE",
+   "url": "https://youtube.com/shorts/0wL5OjUeeKg",
+   "modo": "programado",
+   "publica": "2026-12-25T23:00:00.000Z"
+  },
+  {
+   "nombre": "reto-gracias",
+   "fecha": "2026-12-25T16:05:22.000Z",
+   "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN",
+   "url": "https://youtube.com/shorts/JQgHKPPwv8A",
+   "modo": "programado",
+   "publica": "2026-12-26T14:00:00.000Z"
   }
  ]
 }
