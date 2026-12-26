@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-25T19:17:57Z",
+ "leido": "2026-12-26T01:41:45Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 50,
+  "suscriptores": 51,
   "suscriptores_ocultos": false,
-  "vistas": 14433,
-  "videos": 34
+  "vistas": 14518,
+  "videos": 35
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -113,7 +113,7 @@
   "E2msqvGhXnA": {
    "titulo": "VALES MÁS DE LO QUE TE HICIERON CREER #shorts",
    "visible": "public",
-   "vistas": 638,
+   "vistas": 639,
    "likes": 31,
    "comentarios": 0,
    "ultimos": []
@@ -155,7 +155,7 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 985,
+   "vistas": 986,
    "likes": 39,
    "comentarios": 2,
    "ultimos": [
@@ -181,7 +181,7 @@
   "PlAa5nM0XMc": {
    "titulo": "HOY PUEDE SER EL DÍA QUE LO CAMBIE TODO #shorts",
    "visible": "public",
-   "vistas": 595,
+   "vistas": 596,
    "likes": 26,
    "comentarios": 0,
    "ultimos": []
@@ -189,7 +189,7 @@
   "Yo5kmB55mBw": {
    "titulo": "SUELTA LO QUE YA NO TE HACE BIEN #shorts",
    "visible": "public",
-   "vistas": 1042,
+   "vistas": 1044,
    "likes": 24,
    "comentarios": 0,
    "ultimos": []
@@ -205,7 +205,7 @@
   "Vs_GNMRWEOc": {
    "titulo": "TODO LLEGA A SU TIEMPO, AUNQUE SE SIENTA LENTO #shorts",
    "visible": "public",
-   "vistas": 1030,
+   "vistas": 1033,
    "likes": 47,
    "comentarios": 3,
    "ultimos": [
@@ -249,7 +249,7 @@
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
    "visible": "public",
-   "vistas": 920,
+   "vistas": 925,
    "likes": 60,
    "comentarios": 0,
    "ultimos": []
@@ -265,7 +265,7 @@
   "8a_C3jxcTKw": {
    "titulo": "MIRA TODO LO QUE YA LOGRASTE #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -273,15 +273,15 @@
   "Xj5CavxtJQw": {
    "titulo": "CADA MAÑANA ELIGES QUIÉN VAS A SER #shorts",
    "visible": "public",
-   "vistas": 384,
-   "likes": 19,
+   "vistas": 394,
+   "likes": 20,
    "comentarios": 0,
    "ultimos": []
   },
   "FC1FyTyXOgY": {
    "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO #shorts",
    "visible": "public",
-   "vistas": 57,
+   "vistas": 61,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -289,18 +289,37 @@
   "J2nprNQfAv8": {
    "titulo": "3 COSAS QUE HACER ANTES DE DORMIR #shorts",
    "visible": "public",
-   "vistas": 208,
+   "vistas": 259,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "0wL5OjUeeKg": {
    "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 447,
+   "likes": 22,
+   "comentarios": 4,
+   "ultimos": [
+    {
+     "autor": "@EliseoRuiz-j9p",
+     "texto": "Gracias.",
+     "likes": 0,
+     "fecha": "2026-12-26T01:20:27Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Qué gusto que te haya servido! Sigue avanzando, cada día cuenta 🌅"
+    },
+    {
+     "autor": "@AlfonsoRaygoza-v1k",
+     "texto": "Amén gracias por estás palabras",
+     "likes": 0,
+     "fecha": "2026-12-25T23:24:29Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Qué alegría leer tu comentario! Sigue adelante, cada paso cuenta 💪"
+    }
+   ]
   },
   "JQgHKPPwv8A": {
    "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN #shorts",
