@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T10:56:04Z",
+ "leido": "2026-12-26T17:49:33Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 51,
   "suscriptores_ocultos": false,
-  "vistas": 14782,
-  "videos": 35
+  "vistas": 14845,
+  "videos": 36
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -63,7 +63,7 @@
   "KA3wkxiVw28": {
    "titulo": "EMPEZAR DE CERO NO ES VOLVER ATRÁS #shorts",
    "visible": "public",
-   "vistas": 470,
+   "vistas": 471,
    "likes": 21,
    "comentarios": 0,
    "ultimos": []
@@ -121,7 +121,7 @@
   "ecsNV2GPZwk": {
    "titulo": "ESTÁS CANSADO, Y NO ES POR DÉBIL #shorts",
    "visible": "public",
-   "vistas": 80,
+   "vistas": 81,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -155,7 +155,7 @@
   "4FVUGBenknw": {
    "titulo": "ESE SUEÑO NO ES UNA TONTERÍA #shorts",
    "visible": "public",
-   "vistas": 986,
+   "vistas": 988,
    "likes": 39,
    "comentarios": 2,
    "ultimos": [
@@ -273,7 +273,7 @@
   "Xj5CavxtJQw": {
    "titulo": "CADA MAÑANA ELIGES QUIÉN VAS A SER #shorts",
    "visible": "public",
-   "vistas": 404,
+   "vistas": 405,
    "likes": 20,
    "comentarios": 0,
    "ultimos": []
@@ -281,7 +281,7 @@
   "FC1FyTyXOgY": {
    "titulo": "NADIE VE EL ESFUERZO QUE HACES EN SILENCIO #shorts",
    "visible": "public",
-   "vistas": 64,
+   "vistas": 66,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -289,15 +289,15 @@
   "J2nprNQfAv8": {
    "titulo": "3 COSAS QUE HACER ANTES DE DORMIR #shorts",
    "visible": "public",
-   "vistas": 279,
-   "likes": 3,
+   "vistas": 285,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "0wL5OjUeeKg": {
    "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE #shorts",
    "visible": "public",
-   "vistas": 904,
+   "vistas": 900,
    "likes": 28,
    "comentarios": 4,
    "ultimos": [
@@ -323,6 +323,32 @@
   },
   "JQgHKPPwv8A": {
    "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN #shorts",
+   "visible": "public",
+   "vistas": 136,
+   "likes": 9,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@gracielacatalina",
+     "texto": "Acepto el reto",
+     "likes": 0,
+     "fecha": "2026-12-26T16:29:41Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Genial, gracias por sumarte! Cada agradecimiento cuenta, sigue brillando 💪"
+    }
+   ]
+  },
+  "Wr4uLnL1ztI": {
+   "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "AXf-EgsZrxk": {
+   "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
