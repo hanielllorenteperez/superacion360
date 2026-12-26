@@ -25,7 +25,9 @@
   "23-elegir",
   "24-esfuerzo",
   "25-tormenta",
+  "26-enfocate",
   "lista-antes-dormir",
+  "pregunta-diez-anos",
   "reto-gracias"
  ],
  "shorts": [
@@ -244,6 +246,22 @@
    "url": "https://youtube.com/shorts/JQgHKPPwv8A",
    "modo": "programado",
    "publica": "2026-12-26T14:00:00.000Z"
+  },
+  {
+   "nombre": "26-enfocate",
+   "fecha": "2026-12-26T15:22:17.000Z",
+   "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR",
+   "url": "https://youtube.com/shorts/Wr4uLnL1ztI",
+   "modo": "programado",
+   "publica": "2026-12-26T23:00:00.000Z"
+  },
+  {
+   "nombre": "pregunta-diez-anos",
+   "fecha": "2026-12-26T15:22:19.000Z",
+   "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS?",
+   "url": "https://youtube.com/shorts/AXf-EgsZrxk",
+   "modo": "programado",
+   "publica": "2026-12-27T14:00:00.000Z"
   }
  ]
 }
