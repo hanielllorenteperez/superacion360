@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-27T14:29:15Z",
+ "leido": "2026-12-27T19:58:33Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 53,
   "suscriptores_ocultos": false,
-  "vistas": 15956,
+  "vistas": 16067,
   "videos": 38
  },
  "videos": {
@@ -289,7 +289,7 @@
   "J2nprNQfAv8": {
    "titulo": "3 COSAS QUE HACER ANTES DE DORMIR #shorts",
    "visible": "public",
-   "vistas": 311,
+   "vistas": 309,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -342,16 +342,32 @@
   "Wr4uLnL1ztI": {
    "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR #shorts",
    "visible": "public",
-   "vistas": 61,
-   "likes": 3,
+   "vistas": 65,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "AXf-EgsZrxk": {
    "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? #shorts",
    "visible": "public",
-   "vistas": 36,
+   "vistas": 126,
    "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "TejQabIrO4w": {
+   "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ENcXcfHZVYY": {
+   "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   }
