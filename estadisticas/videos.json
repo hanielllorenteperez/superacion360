@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T13:54:22Z",
+ "leido": "2026-12-27T14:29:15Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 53,
   "suscriptores_ocultos": false,
   "vistas": 15956,
-  "videos": 37
+  "videos": 38
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -349,9 +349,9 @@
   },
   "AXf-EgsZrxk": {
    "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 36,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   }
