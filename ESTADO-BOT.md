@@ -71,3 +71,7 @@
 ### 2026-12-26 15:22 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/51966799616)
 - ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR → https://youtube.com/shorts/Wr4uLnL1ztI (público el 2026-12-26T23:00:00.000Z UTC)
 - ¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? → https://youtube.com/shorts/AXf-EgsZrxk (público el 2026-12-27T14:00:00.000Z UTC)
+
+### 2026-12-27 15:45 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52131531251)
+- UN MAL DÍA NO ES UNA MALA VIDA → https://youtube.com/shorts/TejQabIrO4w (público el 2026-12-27T23:00:00.000Z UTC)
+- 3 PASOS PARA EMPEZAR UN HÁBITO → https://youtube.com/shorts/ENcXcfHZVYY (público el 2026-12-28T14:00:00.000Z UTC)
