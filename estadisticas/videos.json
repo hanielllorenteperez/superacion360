@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-28T12:58:33Z",
+ "leido": "2026-12-28T22:56:04Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 54,
   "suscriptores_ocultos": false,
-  "vistas": 16309,
-  "videos": 39
+  "vistas": 16491,
+  "videos": 40
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -273,7 +273,7 @@
   "Xj5CavxtJQw": {
    "titulo": "CADA MAÑANA ELIGES QUIÉN VAS A SER #shorts",
    "visible": "public",
-   "vistas": 407,
+   "vistas": 409,
    "likes": 20,
    "comentarios": 0,
    "ultimos": []
@@ -342,7 +342,7 @@
   "Wr4uLnL1ztI": {
    "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR #shorts",
    "visible": "public",
-   "vistas": 81,
+   "vistas": 83,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -350,21 +350,37 @@
   "AXf-EgsZrxk": {
    "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? #shorts",
    "visible": "public",
-   "vistas": 170,
-   "likes": 1,
+   "vistas": 175,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 173,
-   "likes": 9,
+   "vistas": 176,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "ENcXcfHZVYY": {
    "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO #shorts",
+   "visible": "public",
+   "vistas": 44,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "r-ylUN84LxQ": {
+   "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "AvWkEUjyDMc": {
+   "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
