@@ -27,9 +27,11 @@
   "25-tormenta",
   "26-enfocate",
   "27-animo",
+  "28-proposito",
   "lista-antes-dormir",
   "lista-empezar-habito",
   "pregunta-diez-anos",
+  "reto-cinco-minutos",
   "reto-gracias"
  ],
  "shorts": [
@@ -280,6 +282,22 @@
    "url": "https://youtube.com/shorts/ENcXcfHZVYY",
    "modo": "programado",
    "publica": "2026-12-28T14:00:00.000Z"
+  },
+  {
+   "nombre": "28-proposito",
+   "fecha": "2026-12-28T19:33:53.000Z",
+   "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ",
+   "url": "https://youtube.com/shorts/r-ylUN84LxQ",
+   "modo": "programado",
+   "publica": "2026-12-28T23:00:00.000Z"
+  },
+  {
+   "nombre": "reto-cinco-minutos",
+   "fecha": "2026-12-28T19:33:56.000Z",
+   "titulo": "RETO DE HOY: SOLO CINCO MINUTOS",
+   "url": "https://youtube.com/shorts/AvWkEUjyDMc",
+   "modo": "programado",
+   "publica": "2026-12-29T14:00:00.000Z"
   }
  ]
 }
