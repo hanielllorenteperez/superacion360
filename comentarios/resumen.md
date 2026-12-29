@@ -1,13 +1,10 @@
-Resumen del bot de comentarios (2026-12-26)
+Resumen del bot de comentarios (2026-12-29)
 
 ## 💬 Respondidos (1)
 
-- **@EliseoRuiz-j9p** en «LAS TORMENTAS NO DURAN PARA SIEMPRE #shorts»: _Gracias._ — [ver](https://www.youtube.com/watch?v=0wL5OjUeeKg&lc=UgxmGO07lQaOcGekQJl4AaABAg)
-  - ➜ ¡Qué gusto que te haya servido! Sigue avanzando, cada día cuenta 🌅
+- **@GladisLilaAguilera** en «EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts»: _Otra mentira no gracias_ — [ver](https://www.youtube.com/watch?v=r-ylUN84LxQ&lc=UgxdMQb8LVy8dwo3qWh4AaABAg)
+  - ➜ Gracias por tu comentario, seguimos trabajando para inspirar 🌅
 
-### Pasada de las 16:57 UTC
+## 🗑️ Ignorados (1)
 
-## 💬 Respondidos (1)
-
-- **@gracielacatalina** en «RETO DE HOY: DA LAS GRACIAS A ALGUIEN #shorts»: _Acepto el reto_ — [ver](https://www.youtube.com/watch?v=JQgHKPPwv8A&lc=Ugw5Lpc0wcBlEsA5Y5B4AaABAg)
-  - ➜ ¡Genial, gracias por sumarte! Cada agradecimiento cuenta, sigue brillando 💪
+- **@teresitavioletamunozvaldes6939** en «EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts»: _Amenamenamen_ — [ver](https://www.youtube.com/watch?v=r-ylUN84LxQ&lc=UgzLswNhVhwAwC82Jwp4AaABAg) (spam o contenido no relevante)
