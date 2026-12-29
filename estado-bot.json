@@ -28,9 +28,11 @@
   "26-enfocate",
   "27-animo",
   "28-proposito",
+  "29-valentia",
   "lista-antes-dormir",
   "lista-empezar-habito",
   "pregunta-diez-anos",
+  "pregunta-sin-miedo",
   "reto-cinco-minutos",
   "reto-gracias"
  ],
@@ -298,6 +300,22 @@
    "url": "https://youtube.com/shorts/AvWkEUjyDMc",
    "modo": "programado",
    "publica": "2026-12-29T14:00:00.000Z"
+  },
+  {
+   "nombre": "29-valentia",
+   "fecha": "2026-12-29T00:17:56.000Z",
+   "titulo": "SER VALIENTE NO ES NO TENER MIEDO",
+   "url": "https://youtube.com/shorts/12q3-m-_phU",
+   "modo": "programado",
+   "publica": "2026-12-29T23:00:00.000Z"
+  },
+  {
+   "nombre": "pregunta-sin-miedo",
+   "fecha": "2026-12-29T00:17:59.000Z",
+   "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO?",
+   "url": "https://youtube.com/shorts/Lf1n3X-RTgM",
+   "modo": "programado",
+   "publica": "2026-12-30T14:00:00.000Z"
   }
  ]
 }

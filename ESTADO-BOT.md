@@ -79,3 +79,7 @@
 ### 2026-12-28 19:33 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52368409107)
 - EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ → https://youtube.com/shorts/r-ylUN84LxQ (público el 2026-12-28T23:00:00.000Z UTC)
 - RETO DE HOY: SOLO CINCO MINUTOS → https://youtube.com/shorts/AvWkEUjyDMc (público el 2026-12-29T14:00:00.000Z UTC)
+
+### 2026-12-29 00:17 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52414386531)
+- SER VALIENTE NO ES NO TENER MIEDO → https://youtube.com/shorts/12q3-m-_phU (público el 2026-12-29T23:00:00.000Z UTC)
+- ¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? → https://youtube.com/shorts/Lf1n3X-RTgM (público el 2026-12-30T14:00:00.000Z UTC)
