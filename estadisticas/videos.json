@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T17:56:18Z",
+ "leido": "2026-12-29T23:54:41Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 57,
+  "suscriptores": 58,
   "suscriptores_ocultos": false,
   "vistas": 17002,
-  "videos": 42
+  "videos": 43
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -324,7 +324,7 @@
   "JQgHKPPwv8A": {
    "titulo": "RETO DE HOY: DA LAS GRACIAS A ALGUIEN #shorts",
    "visible": "public",
-   "vistas": 178,
+   "vistas": 177,
    "likes": 9,
    "comentarios": 2,
    "ultimos": [
@@ -358,15 +358,15 @@
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 182,
-   "likes": 10,
+   "vistas": 185,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
   "ENcXcfHZVYY": {
    "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO #shorts",
    "visible": "public",
-   "vistas": 54,
+   "vistas": 58,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -374,10 +374,19 @@
   "r-ylUN84LxQ": {
    "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
    "visible": "public",
-   "vistas": 433,
-   "likes": 25,
-   "comentarios": 3,
+   "vistas": 458,
+   "likes": 28,
+   "comentarios": 5,
    "ultimos": [
+    {
+     "autor": "@SilvinaFlecha-n1y",
+     "texto": "Gracias😂❤",
+     "likes": 0,
+     "fecha": "2026-12-29T23:08:36Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Qué alegría leer tu agradecimiento! Sigue brillando y avanzando 🌅"
+    },
     {
      "autor": "@teresitavioletamunozvaldes6939",
      "texto": "Amenamenamen",
@@ -401,15 +410,15 @@
   "AvWkEUjyDMc": {
    "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
    "visible": "public",
-   "vistas": 47,
+   "vistas": 64,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "12q3-m-_phU": {
    "titulo": "SER VALIENTE NO ES NO TENER MIEDO #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 18,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
