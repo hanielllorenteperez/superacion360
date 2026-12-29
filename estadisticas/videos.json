@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T08:16:29Z",
+ "leido": "2026-12-29T17:30:46Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 57,
   "suscriptores_ocultos": false,
   "vistas": 16554,
-  "videos": 41
+  "videos": 42
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -342,7 +342,7 @@
   "Wr4uLnL1ztI": {
    "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR #shorts",
    "visible": "public",
-   "vistas": 89,
+   "vistas": 90,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 178,
+   "vistas": 179,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -374,8 +374,8 @@
   "r-ylUN84LxQ": {
    "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
    "visible": "public",
-   "vistas": 343,
-   "likes": 24,
+   "vistas": 432,
+   "likes": 25,
    "comentarios": 3,
    "ultimos": [
     {
@@ -400,9 +400,9 @@
   },
   "AvWkEUjyDMc": {
    "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 28,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
