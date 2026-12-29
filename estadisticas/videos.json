@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-28T23:20:30Z",
+ "leido": "2026-12-29T07:37:52Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 54,
+  "suscriptores": 57,
   "suscriptores_ocultos": false,
-  "vistas": 16491,
+  "vistas": 16554,
   "videos": 41
  },
  "videos": {
@@ -249,7 +249,7 @@
   "yNeQPQrL2FQ": {
    "titulo": "NO TIENES QUE SER PERFECTO, SOLO MEJOR QUE AYER #shorts",
    "visible": "public",
-   "vistas": 929,
+   "vistas": 930,
    "likes": 60,
    "comentarios": 0,
    "ultimos": []
@@ -297,7 +297,7 @@
   "0wL5OjUeeKg": {
    "titulo": "LAS TORMENTAS NO DURAN PARA SIEMPRE #shorts",
    "visible": "public",
-   "vistas": 1002,
+   "vistas": 1003,
    "likes": 30,
    "comentarios": 4,
    "ultimos": [
@@ -342,23 +342,23 @@
   "Wr4uLnL1ztI": {
    "titulo": "ENFÓCATE EN LO QUE SÍ PUEDES CONTROLAR #shorts",
    "visible": "public",
-   "vistas": 87,
-   "likes": 4,
+   "vistas": 89,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
   "AXf-EgsZrxk": {
    "titulo": "¿QUÉ TE DIRÍA TU YO DE DIEZ AÑOS? #shorts",
    "visible": "public",
-   "vistas": 175,
-   "likes": 2,
+   "vistas": 189,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 176,
+   "vistas": 179,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "ENcXcfHZVYY": {
    "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO #shorts",
    "visible": "public",
-   "vistas": 46,
+   "vistas": 53,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -374,13 +374,48 @@
   "r-ylUN84LxQ": {
    "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
    "visible": "public",
-   "vistas": 6,
-   "likes": 1,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 412,
+   "likes": 24,
+   "comentarios": 3,
+   "ultimos": [
+    {
+     "autor": "@teresitavioletamunozvaldes6939",
+     "texto": "Amenamenamen",
+     "likes": 0,
+     "fecha": "2026-12-29T01:45:56Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@GladisLilaAguilera",
+     "texto": "Otra mentira no gracias",
+     "likes": 0,
+     "fecha": "2026-12-29T01:20:18Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "Gracias por tu comentario, seguimos trabajando para inspirar 🌅"
+    }
+   ]
   },
   "AvWkEUjyDMc": {
    "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "12q3-m-_phU": {
+   "titulo": "SER VALIENTE NO ES NO TENER MIEDO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Lf1n3X-RTgM": {
+   "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
