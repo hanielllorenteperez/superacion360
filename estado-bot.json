@@ -29,8 +29,10 @@
   "27-animo",
   "28-proposito",
   "29-valentia",
+  "30-decision",
   "lista-antes-dormir",
   "lista-empezar-habito",
+  "lista-mal-dia",
   "pregunta-diez-anos",
   "pregunta-sin-miedo",
   "reto-cinco-minutos",
@@ -316,6 +318,22 @@
    "url": "https://youtube.com/shorts/Lf1n3X-RTgM",
    "modo": "programado",
    "publica": "2026-12-30T14:00:00.000Z"
+  },
+  {
+   "nombre": "30-decision",
+   "fecha": "2026-12-30T01:05:09.000Z",
+   "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA",
+   "url": "https://youtube.com/shorts/LZ6jzaWAi1o",
+   "modo": "programado",
+   "publica": "2026-12-30T23:00:00.000Z"
+  },
+  {
+   "nombre": "lista-mal-dia",
+   "fecha": "2026-12-30T01:05:11.000Z",
+   "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL",
+   "url": "https://youtube.com/shorts/FllvVtnHshw",
+   "modo": "programado",
+   "publica": "2026-12-31T14:00:00.000Z"
   }
  ]
 }

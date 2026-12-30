@@ -83,3 +83,7 @@
 ### 2026-12-29 00:17 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52414386531)
 - SER VALIENTE NO ES NO TENER MIEDO → https://youtube.com/shorts/12q3-m-_phU (público el 2026-12-29T23:00:00.000Z UTC)
 - ¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? → https://youtube.com/shorts/Lf1n3X-RTgM (público el 2026-12-30T14:00:00.000Z UTC)
+
+### 2026-12-30 01:05 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52650386755)
+- TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA → https://youtube.com/shorts/LZ6jzaWAi1o (público el 2026-12-30T23:00:00.000Z UTC)
+- 3 IDEAS PARA UN DÍA DIFÍCIL → https://youtube.com/shorts/FllvVtnHshw (público el 2026-12-31T14:00:00.000Z UTC)
