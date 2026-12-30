@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-30T00:31:06Z",
+ "leido": "2026-12-30T07:10:42Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 58,
   "suscriptores_ocultos": false,
-  "vistas": 17002,
+  "vistas": 17127,
   "videos": 43
  },
  "videos": {
@@ -358,7 +358,7 @@
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 185,
+   "vistas": 187,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "ENcXcfHZVYY": {
    "titulo": "3 PASOS PARA EMPEZAR UN HÁBITO #shorts",
    "visible": "public",
-   "vistas": 58,
+   "vistas": 62,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -374,8 +374,8 @@
   "r-ylUN84LxQ": {
    "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
    "visible": "public",
-   "vistas": 458,
-   "likes": 28,
+   "vistas": 490,
+   "likes": 30,
    "comentarios": 5,
    "ultimos": [
     {
@@ -410,7 +410,7 @@
   "AvWkEUjyDMc": {
    "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
    "visible": "public",
-   "vistas": 64,
+   "vistas": 89,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -418,13 +418,29 @@
   "12q3-m-_phU": {
    "titulo": "SER VALIENTE NO ES NO TENER MIEDO #shorts",
    "visible": "public",
-   "vistas": 18,
-   "likes": 0,
+   "vistas": 39,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "Lf1n3X-RTgM": {
    "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "LZ6jzaWAi1o": {
+   "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "FllvVtnHshw": {
+   "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
