@@ -30,13 +30,15 @@
   "28-proposito",
   "29-valentia",
   "30-decision",
+  "31-empieza",
   "lista-antes-dormir",
   "lista-empezar-habito",
   "lista-mal-dia",
   "pregunta-diez-anos",
   "pregunta-sin-miedo",
   "reto-cinco-minutos",
-  "reto-gracias"
+  "reto-gracias",
+  "reto-sin-quejas"
  ],
  "shorts": [
   {
@@ -334,6 +336,22 @@
    "url": "https://youtube.com/shorts/FllvVtnHshw",
    "modo": "programado",
    "publica": "2026-12-31T14:00:00.000Z"
+  },
+  {
+   "nombre": "31-empieza",
+   "fecha": "2026-12-31T00:46:53.000Z",
+   "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO",
+   "url": "https://youtube.com/shorts/NeN97BrHfIg",
+   "modo": "programado",
+   "publica": "2026-12-31T23:00:00.000Z"
+  },
+  {
+   "nombre": "reto-sin-quejas",
+   "fecha": "2026-12-31T00:46:55.000Z",
+   "titulo": "RETO DE HOY: UN DÍA SIN QUEJARTE",
+   "url": "https://youtube.com/shorts/kBCgHeNktnU",
+   "modo": "programado",
+   "publica": "2027-01-01T14:00:00.000Z"
   }
  ]
 }

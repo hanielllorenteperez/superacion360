@@ -87,3 +87,7 @@
 ### 2026-12-30 01:05 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52650386755)
 - TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA → https://youtube.com/shorts/LZ6jzaWAi1o (público el 2026-12-30T23:00:00.000Z UTC)
 - 3 IDEAS PARA UN DÍA DIFÍCIL → https://youtube.com/shorts/FllvVtnHshw (público el 2026-12-31T14:00:00.000Z UTC)
+
+### 2026-12-31 00:46 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/52872343687)
+- EMPIEZA AUNQUE NO ESTÉS LISTO → https://youtube.com/shorts/NeN97BrHfIg (público el 2026-12-31T23:00:00.000Z UTC)
+- RETO DE HOY: UN DÍA SIN QUEJARTE → https://youtube.com/shorts/kBCgHeNktnU (público el 2027-01-01T14:00:00.000Z UTC)
