@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-31T00:27:05Z",
+ "leido": "2026-12-31T07:14:03Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 58,
+  "suscriptores": 59,
   "suscriptores_ocultos": false,
-  "vistas": 17235,
+  "vistas": 17345,
   "videos": 45
  },
  "videos": {
@@ -358,7 +358,7 @@
   "TejQabIrO4w": {
    "titulo": "UN MAL DÍA NO ES UNA MALA VIDA #shorts",
    "visible": "public",
-   "vistas": 189,
+   "vistas": 190,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -374,8 +374,8 @@
   "r-ylUN84LxQ": {
    "titulo": "EL MUNDO NECESITA A LA PERSONA QUE ERES TÚ #shorts",
    "visible": "public",
-   "vistas": 515,
-   "likes": 31,
+   "vistas": 531,
+   "likes": 32,
    "comentarios": 5,
    "ultimos": [
     {
@@ -410,7 +410,7 @@
   "AvWkEUjyDMc": {
    "titulo": "RETO DE HOY: SOLO CINCO MINUTOS #shorts",
    "visible": "public",
-   "vistas": 99,
+   "vistas": 107,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -418,7 +418,7 @@
   "12q3-m-_phU": {
    "titulo": "SER VALIENTE NO ES NO TENER MIEDO #shorts",
    "visible": "public",
-   "vistas": 45,
+   "vistas": 48,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -426,7 +426,7 @@
   "Lf1n3X-RTgM": {
    "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? #shorts",
    "visible": "public",
-   "vistas": 65,
+   "vistas": 81,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -434,13 +434,29 @@
   "LZ6jzaWAi1o": {
    "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA #shorts",
    "visible": "public",
-   "vistas": 24,
-   "likes": 2,
+   "vistas": 133,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
   "FllvVtnHshw": {
    "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "NeN97BrHfIg": {
+   "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "kBCgHeNktnU": {
+   "titulo": "RETO DE HOY: UN DÍA SIN QUEJARTE #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
