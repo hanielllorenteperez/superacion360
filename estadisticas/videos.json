@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-31T17:51:32Z",
+ "leido": "2026-12-31T23:52:26Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 59,
   "suscriptores_ocultos": false,
   "vistas": 17512,
-  "videos": 46
+  "videos": 47
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -418,7 +418,7 @@
   "12q3-m-_phU": {
    "titulo": "SER VALIENTE NO ES NO TENER MIEDO #shorts",
    "visible": "public",
-   "vistas": 48,
+   "vistas": 52,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -426,7 +426,7 @@
   "Lf1n3X-RTgM": {
    "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? #shorts",
    "visible": "public",
-   "vistas": 81,
+   "vistas": 88,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -434,7 +434,7 @@
   "LZ6jzaWAi1o": {
    "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA #shorts",
    "visible": "public",
-   "vistas": 129,
+   "vistas": 130,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -442,16 +442,16 @@
   "FllvVtnHshw": {
    "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL #shorts",
    "visible": "public",
-   "vistas": 30,
-   "likes": 0,
+   "vistas": 79,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "NeN97BrHfIg": {
    "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 19,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
