@@ -1,13 +1,13 @@
 {
  "fondos": {
-  "atardecer-valle": 9,
-  "bosque": 9,
+  "atardecer-valle": 10,
+  "bosque": 10,
   "campo": 10,
   "cascada": 10,
-  "estrellas": 9,
+  "estrellas": 10,
   "hojas": 9,
   "lago-bruma": 10,
-  "mar": 9,
+  "mar": 10,
   "montana": 10,
   "niebla": 10,
   "nubes": 10,
@@ -21,20 +21,20 @@
   "bosque-otono": 10,
   "carretera-bosque": 10,
   "carretera-nevada": 10,
-  "cumbres-amanecer": 9,
-  "dunas": 9,
+  "cumbres-amanecer": 10,
+  "dunas": 10,
   "estrellas-montana": 10,
-  "faro": 9,
+  "faro": 10,
   "girasoles": 10,
   "girasoles-atardecer": 10,
   "gotas-cristal": 10,
   "lavanda": 10,
-  "nevada": 9,
+  "nevada": 10,
   "nieve-pinos": 10,
-  "nubes-sol": 9,
+  "nubes-sol": 10,
   "pajaros-atardecer": 10,
   "playa-aerea": 10,
-  "rio-bosque": 9,
+  "rio-bosque": 10,
   "sendero-otono": 10
  },
  "musica": {
@@ -43,44 +43,44 @@
   "rumination": 6,
   "teller-of-the-tales": 6,
   "almost-in-f": 6,
-  "clean-soul": 6,
+  "clean-soul": 7,
   "dreams-become-real": 6,
-  "healing": 5,
+  "healing": 6,
   "inspired": 6,
   "meditation-impromptu-01": 6,
   "reawakening": 6,
   "windswept": 6
  },
  "subs": {
-  "karaoke": 9,
+  "karaoke": 10,
   "pildora": 10,
-  "cine": 10,
+  "cine": 11,
   "caja": 10
  },
  "gancho": {
   "caja": 10,
-  "titular": 10,
-  "comillas": 9,
+  "titular": 11,
+  "comillas": 10,
   "nota": 10
  },
  "grade": {
-  "natural": 10,
+  "natural": 11,
   "calido": 10,
-  "dorado": 9,
+  "dorado": 10,
   "frio": 10
  },
  "acento": {
-  "oro": 10,
+  "oro": 11,
   "cian": 10,
-  "lila": 9,
+  "lila": 10,
   "coral": 10
  },
  "zoom": {
-  "entra": 20,
-  "sale": 19
+  "entra": 21,
+  "sale": 20
  },
  "barra": {
-  "arriba": 20,
-  "abajo": 19
+  "arriba": 21,
+  "abajo": 20
  }
 }

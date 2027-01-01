@@ -31,10 +31,12 @@
   "29-valentia",
   "30-decision",
   "31-empieza",
+  "32-descanso-merecido",
   "lista-antes-dormir",
   "lista-empezar-habito",
   "lista-mal-dia",
   "pregunta-diez-anos",
+  "pregunta-quien-llamar",
   "pregunta-sin-miedo",
   "reto-cinco-minutos",
   "reto-gracias",
@@ -352,6 +354,22 @@
    "url": "https://youtube.com/shorts/kBCgHeNktnU",
    "modo": "programado",
    "publica": "2027-01-01T14:00:00.000Z"
+  },
+  {
+   "nombre": "32-descanso-merecido",
+   "fecha": "2027-01-01T01:05:39.000Z",
+   "titulo": "DESCANSAR TAMBIÉN ES AVANZAR",
+   "url": "https://youtube.com/shorts/13oWm_TixLI",
+   "modo": "programado",
+   "publica": "2027-01-01T23:00:00.000Z"
+  },
+  {
+   "nombre": "pregunta-quien-llamar",
+   "fecha": "2027-01-01T01:05:42.000Z",
+   "titulo": "¿A QUIÉN TIENES QUE LLAMAR HOY?",
+   "url": "https://youtube.com/shorts/XO6GTu4EJDY",
+   "modo": "programado",
+   "publica": "2027-01-02T14:00:00.000Z"
   }
  ]
 }
