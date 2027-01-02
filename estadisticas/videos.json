@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T18:09:21Z",
+ "leido": "2027-01-02T00:03:48Z",
  "canal": {
   "nombre": "Superación360",
-  "suscriptores": 61,
+  "suscriptores": 62,
   "suscriptores_ocultos": false,
   "vistas": 17677,
-  "videos": 48
+  "videos": 49
  },
  "videos": {
   "0zrcOdrdhvg": {
@@ -426,7 +426,7 @@
   "Lf1n3X-RTgM": {
    "titulo": "¿QUÉ HARÍAS SI NO TUVIERAS MIEDO? #shorts",
    "visible": "public",
-   "vistas": 96,
+   "vistas": 97,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -434,15 +434,25 @@
   "LZ6jzaWAi1o": {
    "titulo": "TU VIDA CAMBIA CON UNA DECISIÓN TRANQUILA #shorts",
    "visible": "public",
-   "vistas": 132,
-   "likes": 5,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 141,
+   "likes": 6,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@silviaguaman5163",
+     "texto": "Hola mellamo  Valentina  Delgado",
+     "likes": 0,
+     "fecha": "2027-01-01T20:04:10Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Hola! Gracias por estar aquí 🌅"
+    }
+   ]
   },
   "FllvVtnHshw": {
    "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL #shorts",
    "visible": "public",
-   "vistas": 82,
+   "vistas": 84,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -450,24 +460,24 @@
   "NeN97BrHfIg": {
    "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO #shorts",
    "visible": "public",
-   "vistas": 69,
-   "likes": 2,
+   "vistas": 106,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "kBCgHeNktnU": {
    "titulo": "RETO DE HOY: UN DÍA SIN QUEJARTE #shorts",
    "visible": "public",
-   "vistas": 508,
-   "likes": 15,
+   "vistas": 684,
+   "likes": 16,
    "comentarios": 0,
    "ultimos": []
   },
   "13oWm_TixLI": {
    "titulo": "DESCANSAR TAMBIÉN ES AVANZAR #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 65,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
