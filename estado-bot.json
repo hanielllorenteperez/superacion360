@@ -32,7 +32,9 @@
   "30-decision",
   "31-empieza",
   "32-descanso-merecido",
+  "33-envidia",
   "lista-antes-dormir",
+  "lista-dejar-aplazar",
   "lista-empezar-habito",
   "lista-mal-dia",
   "pregunta-diez-anos",
@@ -370,6 +372,22 @@
    "url": "https://youtube.com/shorts/XO6GTu4EJDY",
    "modo": "programado",
    "publica": "2027-01-02T14:00:00.000Z"
+  },
+  {
+   "nombre": "33-envidia",
+   "fecha": "2027-01-02T01:04:43.000Z",
+   "titulo": "LA ENVIDIA TE ENSEÑA LO QUE QUIERES",
+   "url": "https://youtube.com/shorts/G0oCAVA-x0E",
+   "modo": "programado",
+   "publica": "2027-01-02T23:00:00.000Z"
+  },
+  {
+   "nombre": "lista-dejar-aplazar",
+   "fecha": "2027-01-02T01:04:45.000Z",
+   "titulo": "3 TRUCOS PARA DEJAR DE APLAZARLO TODO",
+   "url": "https://youtube.com/shorts/yoEohwz-yqo",
+   "modo": "programado",
+   "publica": "2027-01-03T14:00:00.000Z"
   }
  ]
 }

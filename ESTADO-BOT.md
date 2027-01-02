@@ -95,3 +95,7 @@
 ### 2027-01-01 01:05 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/53065655031)
 - DESCANSAR TAMBIÉN ES AVANZAR → https://youtube.com/shorts/13oWm_TixLI (público el 2027-01-01T23:00:00.000Z UTC)
 - ¿A QUIÉN TIENES QUE LLAMAR HOY? → https://youtube.com/shorts/XO6GTu4EJDY (público el 2027-01-02T14:00:00.000Z UTC)
+
+### 2027-01-02 01:04 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/superacion360/actions/runs/53226043234)
+- LA ENVIDIA TE ENSEÑA LO QUE QUIERES → https://youtube.com/shorts/G0oCAVA-x0E (público el 2027-01-02T23:00:00.000Z UTC)
+- 3 TRUCOS PARA DEJAR DE APLAZARLO TODO → https://youtube.com/shorts/yoEohwz-yqo (público el 2027-01-03T14:00:00.000Z UTC)
