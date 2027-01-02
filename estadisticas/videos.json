@@ -1,10 +1,10 @@
 {
- "leido": "2027-01-02T00:40:26Z",
+ "leido": "2027-01-02T07:00:11Z",
  "canal": {
   "nombre": "Superación360",
   "suscriptores": 62,
   "suscriptores_ocultos": false,
-  "vistas": 17677,
+  "vistas": 18403,
   "videos": 49
  },
  "videos": {
@@ -27,7 +27,7 @@
   "tGWHir2MsBs": {
    "titulo": "SI ESTÁS A PUNTO DE RENDIRTE, ESCUCHA ESTO #shorts",
    "visible": "public",
-   "vistas": 768,
+   "vistas": 769,
    "likes": 28,
    "comentarios": 4,
    "ultimos": [
@@ -452,7 +452,7 @@
   "FllvVtnHshw": {
    "titulo": "3 IDEAS PARA UN DÍA DIFÍCIL #shorts",
    "visible": "public",
-   "vistas": 84,
+   "vistas": 86,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -460,29 +460,45 @@
   "NeN97BrHfIg": {
    "titulo": "EMPIEZA AUNQUE NO ESTÉS LISTO #shorts",
    "visible": "public",
-   "vistas": 120,
-   "likes": 6,
+   "vistas": 293,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "kBCgHeNktnU": {
    "titulo": "RETO DE HOY: UN DÍA SIN QUEJARTE #shorts",
    "visible": "public",
-   "vistas": 684,
-   "likes": 16,
+   "vistas": 697,
+   "likes": 17,
    "comentarios": 0,
    "ultimos": []
   },
   "13oWm_TixLI": {
    "titulo": "DESCANSAR TAMBIÉN ES AVANZAR #shorts",
    "visible": "public",
-   "vistas": 83,
-   "likes": 3,
+   "vistas": 311,
+   "likes": 9,
    "comentarios": 0,
    "ultimos": []
   },
   "XO6GTu4EJDY": {
    "titulo": "¿A QUIÉN TIENES QUE LLAMAR HOY? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "G0oCAVA-x0E": {
+   "titulo": "LA ENVIDIA TE ENSEÑA LO QUE QUIERES #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "yoEohwz-yqo": {
+   "titulo": "3 TRUCOS PARA DEJAR DE APLAZARLO TODO #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
